@@ -65,7 +65,7 @@ a{color:var(--accent)}
 <header class="hero"><div class="hero-top"><div>
 <h1>GitHub 日报</h1>
 <div class="meta">2026-11-30 · Star/Fork 仓库动态 + Trending 深度报告</div></div>
-<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-10" max="2026-12-01" value="2026-11-30"></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-10" max="2026-12-02" value="2026-11-30"></div>
 </div></header>
 
 <h2 class="section">一、Star / Fork 仓库动态</h2>
@@ -109,7 +109,7 @@ a{color:var(--accent)}
 <p><b>是什么：</b>企业缺按自家流程定制的 skills（销售话术/代码规范/审批流/SOP），部署到员工的 Claude Code/Cursor。</p><p><b>为什么值得做：</b>skills 仍是增速最快品类：last30days-skill 周增 4,898 居首，stitch-skills +2,387、ffmpeg-skill +3,016 新进周榜；你的强项正是 AI 落地工程。</p><p><b>第一步：</b>本周把 diagram-design、last30days-skill 跑通，录 3 条中文演示视频发 B 站/视频号验流量，再去猪八戒挂“企业 AI 提效 skill 定制”（2,000-5,000 元/包）。</p></div><div class="opp"><h3>机会 4：n8n nod 个人 agent 代部署</h3>
 <p><b>是什么：</b>n8n 官方开源个人 agent nod 的部署与调教服务：装好、接好工具、配好日常任务。</p><p><b>为什么值得做：</b>nod 周增 2,065、总 5,256，11-27 发 v0.10.0 新增卡片式回答；n8n 官方背书，与你的 n8n 强项直接对口。</p><p><b>第一步：</b>本地 Docker 跑通 nod，配 3 个常用任务（收邮件摘要、定时提醒、文件整理）做成一页案例，再推给 n8n 老客户。</p></div><div class="compact"><b>明确不跟：</b>Claude-BugHunter（红队技能包，面向安全从业者，普通开发者无变现抓手）、minimind（教学向从零训模型，复现容易、变现路径弱）、HermesEnabler（改机启用隐藏功能，改机向、风险高）——三者都是围观型热点，不硬凑。</div><footer>数据来源：GitHub Trending（daily / weekly）与 GitHub REST API · 趋势判断为分析师观点，仅供参考</footer>
 </div><script>
-const ARCHIVE_DATES=["2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-11","2026-10-10"];const CURRENT_DATE="2026-11-30";
+const ARCHIVE_DATES=["2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13","2026-10-12","2026-10-11","2026-10-10"];const CURRENT_DATE="2026-11-30";
 document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
 </script>
 <script>
