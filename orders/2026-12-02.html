@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>网站需求接单分析 · 2026-12-02</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.dtable{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:14.5px;overflow:hidden}
+.dtable th,.dtable td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.dtable thead th{background:#f6f8fa;font-size:13px;color:var(--muted)}
+.dtable tbody tr:last-child td{border-bottom:none}
+.compact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:14.5px;color:#333;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.card h3{margin:0 0 8px;font-size:16.5px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card .row{font-size:14px;margin:6px 0;color:#333}
+.card .row b{color:#111}
+.card .tag{font-size:12px;background:#f1f4f9;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-right:6px;color:#555;white-space:nowrap}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 26px;margin-bottom:14px}
+.entry h3{margin:0 0 8px;font-size:16.5px}
+.entry p{margin:6px 0;font-size:14.5px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav class="sitenav"><a href="../">日报中心</a><a href="../github/">GitHub 分析</a><a href="../orders/" class="active">接单分析</a><a href="../opportunities/">机会执行</a></nav>
+<header class="hero"><div class="hero-top"><div>
+<h1>网站需求接单分析报告</h1>
+<div class="meta">2026-12-02 · 网站类外包需求扫描、价格区间与接单切入点</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-13" max="2026-12-02" value="2026-12-02"></div>
+</div></header>
+
+<h2 class="section">一、今日需求速览</h2>
+<div class="compact">今日需求速览：客栈 30 张名片、86 个作品中政务/行业系统 34 条仍最大（与昨日 35 条基本持平）；AI 类 11 条→6 条回落近半，飞书差旅报销审计与 LLM 智能投研轮换下榜；品牌官网 5 条→12 条翻倍回暖；按月雇佣主流仍 10,875 元/月（8 张），13,050 元/月由 2 张涨至 5 张；猪八戒榜单仅 TOP12 微涨 ¥10，其余 14 项不动，TOP7 ¥4,800 连续十日守榜；兼职程序员总数 1,281,789 位，较昨日增加 511。</div><h2 class="section">二、需求分类与价格</h2>
+<table class="dtable"><thead><tr><th>类别</th><th>需求量</th><th>预算区间</th><th>主流技术栈</th><th>备注</th></tr></thead>
+<tbody><tr><td><b>政务 / 行业系统</b></td><td>客栈今日可见 34 条（蜂鸟物联解决方案、农机作业指挥与作业管理系统、多源日志大数据存储和审计分析系统、专利综合服务平台、中国烟草标准化网、SAP 出库单屏幕增强、OA 系统对接 SAP 自动生成财务凭证、智慧园区、智慧教室控制、企业进销存管理系统、IoT 网页数据大屏、医院资产管理系统、医院人员考核系统、企业工资条管理系统、冷库 wms 系统、施工企业合同管理系统、odoo10 项目、物联网监测项目等）</td><td>演示级 3—8 万元，标准业务站 8—25 万元，高并发交易站 25—80 万元</td><td>Java 后端 + 前端、权限 / 报表 / 物联网监测</td><td>与昨日 35 条基本持平；新增农机作业指挥、智慧园区、智慧教室控制、医院人员考核、工资条管理（接钉钉）等，SAP 增强与 OA 对接 SAP 各 1 条，行业系统仍是最大类。</td></tr><tr><td><b>AI 智能体 / 知识库定制</b></td><td>客栈今日可见 6 条（AI 智能知识库问答系统、RAG 向量存储、合同改写小工具、多平台商业数据采集与智能分析平台、DeepAttract、AI 产品图生成系统）</td><td>验证型 3—15 万元，业务级 15—60 万元，企业级 60—200 万元+</td><td>Dify / RAGFlow、n8n、LangChain、私有化部署</td><td>较昨日 11 条回落近半；AI 人脉社群平台、AI 智能办公平台、飞书差旅报销审计引擎、LLM 智能投研、中国联通营服 AI 工牌、平面图生成 3d 图全部轮换下榜，新上榜 AI 产品图生成系统 1 条。</td></tr><tr><td><b>微信小程序 / App</b></td><td>客栈今日可见 16 条（校园墙投稿小程序、360 儿童机器人 PC 与手机版、水滴直播手机版、sayki app、ZEGO、城市智慧托育 uniapp 移动端、气车帮、理发店预约系统、门店活动快速报名系统、赛事报名管理系统、建个会小程序、电竞项目、计量漏损 APP、口袋电竞 APP、万店通导购 app、可乐机器人）</td><td>在架价 ¥199—¥4,800（模板走量）；定制商城小程序 18,000—45,000 元</td><td>Uni-app / Taro + 云开发、微信支付</td><td>较昨日 19 条回落；新增托育 uniapp 移动端、电竞与导购类 3 条，预约报名类占 3 条（理发店、门店活动、赛事报名）。</td></tr><tr><td><b>企业品牌官网</b></td><td>客栈今日可见 12 条（钢材门户企业网站、上海联外高复官网、个人网站、wanchain 门户官网设计、苏州弘历五金、四库国学、东财校友会、中国人口学会、Session Vault 产品落地页、维格、WordPress 个人网站、美西时尚）</td><td>展示型 8,000—25,000 元，品牌官网 12,000—30,000 元，营销型 15,000—40,000 元</td><td>WordPress / Next.js + CMS、响应式前端</td><td>较昨日 5 条翻倍回暖；新增门户官网设计、五金与国学类企业站、校友会与学会官网、产品落地页各 1 条，门户型企业站占 2 条。</td></tr><tr><td><b>电商 / 商城系统</b></td><td>客栈今日可见 5 条（校园二手交易平台、蟹卡提货系统、郑州京杰二手商城、厨犇犇、水果商城）</td><td>单商户商城 15,000—30,000 元起，多商户/分销 55,000—120,000 元起</td><td>Vue + Node.js / Java、支付与物流对接</td><td>较昨日 11 条回落；二手交易类占 2 条（校园二手、京杰二手商城），提货与餐饮商城各 1 条，分期乐与 1 号店等标准商城轮换下榜。</td></tr><tr><td><b>外贸独立站 + GEO</b></td><td>客栈今日未见外贸独立站类作品（连续十二日未见）</td><td>模板 3,000—8,000 元，半定制 10,000—25,000 元，全定制 25,000—80,000 元</td><td>WordPress / Shopify、多语言、Schema + llms.txt</td><td>Shopify 月费 27 美元起（约 189 元），SaaS 订阅是持续成本不是一次性费用。</td></tr></tbody></table><h2 class="section">三、值得跟进的需求</h2><div class="grid"><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：AI 智能知识库问答系统 + RAG 向量存储</a></h3>
+<div class="row"><span class="tag">验证型 3—15 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>AI 知识库问答、RAG 向量存储、Dify / RAGFlow</div>
+<div class="row"><b>匹配度：</b>两条同时在榜，知识库问答仍是 AI 类最稳的需求，可复用用户已有的 Dify 部署经验快速出演示。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：多平台商业数据采集与智能分析平台</a></h3>
+<div class="row"><span class="tag">验证型 3—15 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>数据采集、智能分析、AI 办公</div>
+<div class="row"><b>匹配度：</b>数据采集 + 智能分析是 n8n 的拿手场景，连续两日在榜，可做成“采集→分析→日报”一条龙演示。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：AI 产品图生成系统（今日新上榜）</a></h3>
+<div class="row"><span class="tag">验证型 3—15 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>AI 图像生成、电商主图、提示词工程</div>
+<div class="row"><b>匹配度：</b>今日 AI 类唯一新面孔，电商主图生成场景明确，与用户 n8n + 图像模型能力对口，可与知识库打包报价。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：城市智慧托育服务平台 + uniapp 移动端（小程序 + H5）</a></h3>
+<div class="row"><span class="tag">演示级 3—8 万元，标准业务站 8—25 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>Uni-app、小程序 + H5、预约报名</div>
+<div class="row"><b>匹配度：</b>民生政务类需求，小程序 + H5 双端同时出现，uniapp 一套代码覆盖双端，适合做“托育服务 + 预约报名”的行业演示。</div></div><div class="card"><h3><a href="https://www.zbj.com/">猪八戒小程序热销榜 TOP7：微信小程序开发小程序定制设计商城制作 UI 源码电商，¥4,800 连续十日守榜</a></h3>
+<div class="row"><span class="tag">在架价 ¥4,800；榜单区间 ¥199—¥4,800</span><span class="tag">猪八戒（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>小程序定制、商城制作、UI、源码交付</div>
+<div class="row"><b>匹配度：</b>TOP7 连续十日守榜，是榜单最高价锚点，说明“小程序定制设计 + 商城 + UI + 源码”组合仍有稳定买家，报价可对标该档。</div></div></div><h2 class="section">四、价格参考</h2>
+<table class="dtable"><thead><tr><th>类型</th><th>低端</th><th>中端</th><th>高端</th></tr></thead>
+<tbody><tr><td><b>品牌官网</b></td><td>模板站 800—2,500 元（PHP 指南）</td><td>品牌官网 12,000—30,000 元（昆明）</td><td>交互/营销型 25,000—60,000 元（61f2）</td></tr><tr><td><b>电商 / 商城</b></td><td>猪八戒在架小程序 ¥199—¥4,800（模板走量）</td><td>商城小程序 18,000—45,000 元（昆明）</td><td>多商户/分销 55,000—120,000 元起（江门）</td></tr><tr><td><b>外贸独立站</b></td><td>模板 3,000—8,000 元</td><td>半定制 10,000—25,000 元</td><td>全定制 25,000—80,000 元，复杂促销 60,000 元以上</td></tr><tr><td><b>AI 智能体</b></td><td>Dify 专业版 $59/月，n8n Starter €20/月</td><td>验证型 3—15 万元</td><td>业务级 15—60 万元（企业级 60—200 万元+）</td></tr><tr><td><b>模板站</b></td><td>SaaS 360—4,998 元/年（凡科/阿里云万小智）</td><td>WordPress 定制 5,000—15,000 元</td><td>外包定制 15,000—30,000 元起（syour）</td></tr><tr><td><b>年维护 / 代运营</b></td><td>基础维护 1,200—3,600 元/年（昆明）</td><td>维护费按开发费 10%—20%/年（PHP 指南）</td><td>维护 4,800—18,000 元/年（江门），智能体年服务费 15%—30%</td></tr></tbody></table><h2 class="section">五、接单切入点</h2><div class="entry"><h3>AI 类缩水但知识库 + RAG 双双留守：守住最稳的 AI 接单基本盘</h3><p>AI 类从 11 条缩水到 6 条，但知识库问答 + RAG 向量存储双双留守，仍是 AI 类最稳的需求基本盘；新上榜的 AI 产品图生成系统指向电商主图场景，可与知识库打包成组合方案。</p><p><b>第一步：</b>用 Dify 搭一个带 RAG 的行业知识库演示，再加一页“AI 产品图生成”示例（上传商品图出主图），截图与报价（验证型 3—8 万元）挂到客栈作品栏。</p></div><div class="entry"><h3>品牌官网一日翻倍到 12 条：门户站、学会官网、落地页同时回暖</h3><p>品牌官网类一日从 5 条翻倍到 12 条，门户型企业站、校友会与学会官网、产品落地页同时出现，官网需求回暖且类型分散，适合用一套模板快速覆盖。</p><p><b>第一步：</b>用 WordPress / Next.js 做一个带 CMS 的品牌官网模板（含落地页变体），报价单上加“官网 + 落地页打包价 15,000—25,000 元”一行。</p></div><div class="entry"><h3>猪八戒榜单仅 TOP12 微涨 ¥10：模板价锚定，拼差异化加价项</h3><p>猪八戒榜单 15 个服务一个未换，仅 TOP12 微涨 ¥10（¥211→¥221），其余 14 项价格纹丝不动，TOP7 ¥4,800 连续十日守榜，模板价锚定不动，拼的是差异化加价项。</p><p><b>第一步：</b>小程序报价单保留“AI 功能包（交友匹配 / 智能客服）：+1,500—3,500 元”与“源码交付”两行加价项，不跟低价模板卷。</p></div><div class="compact" style="margin-top:20px;color:var(--muted);font-size:13.5px">数据来源与局限说明：程序员客栈分类页今日 curl 成功（200，约 133KB），页面为开发者名片轮换（30 张名片、86 个作品链接），可见案例标题非需求帖，需求量为作品标题计数、无预算数字；其余 13 条为运维/开发工具类（word 转 pdf、python 高性能 logger、Nexus-Stream、ZetaGateway、Nexus-Edge、Web 文件仓库系统、桌面音乐播放器、轻籁音乐播放器、密码保险箱、电机控制、Rust Markdown 编辑器、在线工具箱、mini-translate 浏览器翻译插件）；兼职程序员总数 1,281,789 位（较 12 月 1 日 1,281,278 增加 511）；按月雇佣价 6,525—26,100 元/月，主流 10,875 元/月（8 张）仍第一，分布 6525×2、7612×1、8700×3、10875×8、13050×5、16312×1、17400×4、21750×5、26100×1，17,400 元/月由 6 张降至 4 张，13,050 元/月由 2 张涨至 5 张，8,700 元/月由 2 张涨至 3 张，6,525 元/月由 4 张降至 2 张，15,225 元/月出榜，新出现 16,312 元/月一档，32,625 元/月高价档今日缺席，30,450 元高价档连续九日缺席；猪八戒首页今日 curl 成功（200，约 258KB），小程序开发热销榜 TOP15：TOP1/TOP2/TOP3 轮换（价格跟随服务走：¥1,000/¥3,950/¥500），仅 TOP12 微涨 ¥10（¥211→¥221），其余 14 项价格不变（TOP4 ¥1,199、TOP5 ¥988、TOP6 ¥3,800、TOP7 ¥4,800、TOP8 ¥199、TOP9 ¥3,500、TOP10 ¥390、TOP11 ¥1,680、TOP13 ¥889、TOP14 ¥800、TOP15 ¥688），区间仍 ¥199—¥4,800；TOP7 ¥4,800 连续十日守榜；任务大厅仍被滑块验证拦截，今日未取到猪八戒需求帖；报价口径沿用 136ok、syour、61f2 三份 2026 指南与酷盾区域价差指南，非平台成交价，仅供接单定价参考。</div><footer>数据来源：程序员客栈 / 猪八戒等平台公开需求、市场公开报价 · 仅供接单参考，不构成承诺</footer>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13"];const CURRENT_DATE="2026-12-02";
+document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
+</script></body></html>
