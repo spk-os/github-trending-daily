@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>网站需求接单分析 · 2026-12-04</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.dtable{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:14.5px;overflow:hidden}
+.dtable th,.dtable td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.dtable thead th{background:#f6f8fa;font-size:13px;color:var(--muted)}
+.dtable tbody tr:last-child td{border-bottom:none}
+.compact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:14.5px;color:#333;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.card h3{margin:0 0 8px;font-size:16.5px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card .row{font-size:14px;margin:6px 0;color:#333}
+.card .row b{color:#111}
+.card .tag{font-size:12px;background:#f1f4f9;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-right:6px;color:#555;white-space:nowrap}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 26px;margin-bottom:14px}
+.entry h3{margin:0 0 8px;font-size:16.5px}
+.entry p{margin:6px 0;font-size:14.5px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav class="sitenav"><a href="../">日报中心</a><a href="../github/">GitHub 分析</a><a href="../orders/" class="active">接单分析</a><a href="../opportunities/">机会执行</a></nav>
+<header class="hero"><div class="hero-top"><div>
+<h1>网站需求接单分析报告</h1>
+<div class="meta">2026-12-04 · 网站类外包需求扫描、价格区间与接单切入点</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-13" max="2026-12-04" value="2026-12-04"></div>
+</div></header>
+
+<h2 class="section">一、今日需求速览</h2>
+<div class="compact">今日需求速览：客栈 30 张名片、85 个作品（较昨日 68 个大增 17 个），政务/行业系统 35 条仍最大但大换血，水库双平台、银行类、低代码/BPM 全部下榜，水文、无人机库房、变电站巡检新上榜；AI 类 4 条→6 条回升，DeepAttract 与 AI 产品图生成回归、Agent 项目 hermes-nodejs 新上榜，RAG 向量存储连续留守；小程序/App 8 条→16 条翻倍，新东方在线考试系统、涂乐定制、iF 小程序新上，影院购票双平台一日游下榜；品牌官网 4 条→7 条，wanchain 门户设计回归；按月雇佣主流仍 10,875 元/月（6 张），17,400 元/月由 5 张涨至 6 张并列第一，32,625 与 43,500 元/月高价档双双出榜；猪八戒榜单 TOP4/TOP5 互换、TOP12 跌 ¥20（¥231→¥211）结束两日连涨，TOP7 ¥4,800 连续十二日守榜；兼职程序员总数 1,282,696 位，较昨日增加 404。</div><h2 class="section">二、需求分类与价格</h2>
+<table class="dtable"><thead><tr><th>类别</th><th>需求量</th><th>预算区间</th><th>主流技术栈</th><th>备注</th></tr></thead>
+<tbody><tr><td><b>政务 / 行业系统</b></td><td>客栈今日可见 35 条（北斗融合通信、北京市互联网地税局、股东股权管理系统（集体经济组织成员与股权台账管理平台）、一冶数字建造管控平台、辽宁省医用耗材集采系统、卓信金控公司办公oa手机软件、资产评估平台、恒云通、医院资产管理系统，公司资产管理系统、企业营销开放平台、后向流量管理后台、启运智创医疗辅助系统、医院人员考核系统、企业工资条管理系统(含短信功能，接入钉钉)、售后服务系统(订单管理)、上智培元-特教平台、上智云图、水文在线整编系统、无人机智能库房及充电系统、变电站智能巡检平台、健康上报系统、帷幄停车云服务平台、集团化网站群、物联网监测项目、智能物业管理、菜品管理系统、金字塔用户管理系统、某企业业务中台、网络教育培训系统、白果云教学系统、气车帮、乐客VR店铺管理系统、耳东VR影院、期货评分系统、德基自研运营后台管理系统）</td><td>演示级 3—8 万元，标准业务站 8—25 万元，高并发交易站 25—80 万元</td><td>Java 后端 + 前端、权限 / 报表 / 物联网监测</td><td>较昨日 36 条微降但大换血：水库监测双平台、银行类、低代码平台、企业自研 BPM、分布式协同管控、车载数据对接、智慧跑道全部下榜；水文在线整编、无人机智能库房及充电、变电站智能巡检、股东股权管理、一冶数字建造管控新上榜，能源水利巡检成新方向。</td></tr><tr><td><b>AI 智能体 / 知识库定制</b></td><td>客栈今日可见 6 条（中国联通营服AI工牌、通过平面图生成3d图、RAG向量存储、AI产品图生成系统、DeepAttract、（Agent项目）hermes-nodejs）</td><td>验证型 3—15 万元，业务级 15—60 万元，企业级 60—200 万元+</td><td>Dify / RAGFlow、n8n、LangChain、私有化部署</td><td>较昨日 4 条回升；DeepAttract 与 AI 产品图生成系统双双回归，Agent 项目 hermes-nodejs 新上榜，RAG 向量存储连续留守，AI 数字人下榜。</td></tr><tr><td><b>微信小程序 / App</b></td><td>客栈今日可见 16 条（小商惠APP、德基艺术博物馆小程序、南京德基广场App、合理化建议小程序、新东方在线考试系统小程序开发、涂乐定制(小程序)、艾老结伴(App sotre , 百度应用市场..)、iF小程序及后台管理系统(iF DCC)、挑到、游戏小程序界面设计UI设计、一个招聘小程序设计，画了60个页面、sayki app、医疗美容ipad界面设计、驾考宝典、小打卡、菜谱大全）</td><td>在架价 ¥199—¥4,800（模板走量）；定制商城小程序 18,000—45,000 元</td><td>Uni-app / Taro + 云开发、微信支付</td><td>较昨日 8 条翻倍；影院购票双平台、鲜到家、直客小程序、贝多音乐 NFT 一日游下榜；新东方在线考试系统、涂乐定制、iF 小程序及后台管理、艾老结伴、合理化建议小程序新上，教育与企业服务类小程序成新增主力。</td></tr><tr><td><b>企业品牌官网</b></td><td>客栈今日可见 7 条（卓信金控网站、东财校友会、[教育类]-icourse官网设计、体育类——因动体育官网、wanchain门户官网设计、上海领潮生物科技有限公司网站设计与开发、Credit Linex国际物流平台）</td><td>展示型 8,000—25,000 元，品牌官网 12,000—30,000 元，营销型 15,000—40,000 元</td><td>WordPress / Next.js + CMS、响应式前端</td><td>较昨日 4 条回升；wanchain 门户官网设计回归，icourse 教育官网、因动体育官网、上海领潮生物网站、Credit Linex 国际物流平台新上，上海联外高复官网下榜。</td></tr><tr><td><b>电商 / 商城系统</b></td><td>客栈今日可见 5 条（商城、房产网、云租网、天赐一叶白酒直播带货系统、厨犇犇）</td><td>单商户商城 15,000—30,000 元起，多商户/分销 55,000—120,000 元起</td><td>Vue + Node.js / Java、支付与物流对接</td><td>较昨日 2 条回升；蟹卡提货、水果商城下榜，商城、房产网、云租网、白酒直播带货系统、厨犇犇（回归）新上，直播带货与房产租赁成新增方向。</td></tr><tr><td><b>外贸独立站 + GEO</b></td><td>客栈今日未见外贸独立站类作品（连续十四日未见）</td><td>模板 3,000—8,000 元，半定制 10,000—25,000 元，全定制 25,000—80,000 元</td><td>WordPress / Shopify、多语言、Schema + llms.txt</td><td>Shopify 月费 27 美元起（约 189 元），SaaS 订阅是持续成本不是一次性费用。</td></tr><tr><td><b>运维 / 开发工具</b></td><td>客栈今日可见 16 条（邮件客户端、音乐播放器、image-preview图片预览插件、Linux主动防御内核模块、restful api系统、p2p文件同步、桌面自动化处理图片脚本、word转pdf、轻籁音乐播放器、mini-translate(浏览器翻译插件)、密码保险箱、mifi设备、商业WIFI设备、维格、ZEGO、手机端重构）</td><td>小工具 3,000—15,000 元，插件与桌面工具多为一次性交付</td><td>Python / Node.js、浏览器插件、桌面端</td><td>较昨日 14 条微增；三维模型双工具、图片压缩工具、量化回测框架、nezha 运维管理系统、旋转指路机下榜；Linux 主动防御内核模块、restful api 系统、p2p 文件同步、浏览器翻译插件新上，底层与网络工具成新增方向。</td></tr></tbody></table><h2 class="section">三、值得跟进的需求</h2><div class="grid"><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：RAG 向量存储（留守）+ AI 产品图生成系统与 DeepAttract（双双回归）+ Agent 项目 hermes-nodejs（新上榜）</a></h3>
+<div class="row"><span class="tag">验证型 3—15 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>RAG 向量存储、AI 数字人、Dify / RAGFlow、Agent 开发</div>
+<div class="row"><b>匹配度：</b>AI 类 4 条→6 条回升，回归项与新上榜项指向明确：知识库 + 图像生成 + Agent 开发仍是可打包的组合，RAG 向量存储连续留守是最稳的需求。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：水文在线整编系统 + 无人机智能库房及充电系统 + 变电站智能巡检平台（能源水利巡检新三角）</a></h3>
+<div class="row"><span class="tag">演示级 3—8 万元，标准业务站 8—25 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>物联网监测、水文数据整编、无人机库房、电力巡检</div>
+<div class="row"><b>匹配度：</b>水库监测双平台下榜后，巡检方向立刻由水文、无人机库房、变电站接力，物联网监测项目留守；采集、监测、大屏一条线正好对口 n8n + 数据看板能力。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：新东方在线考试系统小程序开发 + 涂乐定制（小程序）+ iF 小程序及后台管理系统（教育与企业服务类小程序新上）</a></h3>
+<div class="row"><span class="tag">定制商城小程序 18,000—45,000 元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>Uni-app、小程序、在线考试、后台管理</div>
+<div class="row"><b>匹配度：</b>小程序类 8 条→16 条翻倍，新增主力是教育与企业服务类小程序，可用同一套 uni-app 模板复用报价。</div></div><div class="card"><h3><a href="https://www.proginn.com/cat/">客栈今日可见：股东股权管理系统（集体经济组织成员与股权台账管理平台）+ 一冶数字建造管控平台（政务类新上榜）</a></h3>
+<div class="row"><span class="tag">演示级 3—8 万元，标准业务站 8—25 万元</span><span class="tag">程序员客栈（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>Java 后端、股权台账、数字建造管控</div>
+<div class="row"><b>匹配度：</b>政务类大换血中新上榜的两个重型业务系统，台账与管控类需求与用户后端 + 报表能力直接对口。</div></div><div class="card"><h3><a href="https://www.zbj.com/">猪八戒小程序热销榜 TOP7：微信小程序开发小程序定制设计商城制作 UI 源码电商，¥4,800 连续十二日守榜</a></h3>
+<div class="row"><span class="tag">在架价 ¥4,800；榜单区间 ¥199—¥4,800</span><span class="tag">猪八戒（今日实测）</span></div>
+<div class="row"><b>技术要求：</b>小程序定制、商城制作、UI、源码交付</div>
+<div class="row"><b>匹配度：</b>TOP7 连续十二日守榜，是榜单最高价锚点，说明“小程序定制设计 + 商城 + UI + 源码”组合仍有稳定买家，报价可对标该档。</div></div></div><h2 class="section">四、价格参考</h2>
+<table class="dtable"><thead><tr><th>类型</th><th>低端</th><th>中端</th><th>高端</th></tr></thead>
+<tbody><tr><td><b>品牌官网</b></td><td>模板站 800—2,500 元（PHP 指南）</td><td>品牌官网 12,000—30,000 元（昆明）</td><td>交互/营销型 25,000—60,000 元（61f2）</td></tr><tr><td><b>电商 / 商城</b></td><td>猪八戒在架小程序 ¥199—¥4,800（模板走量）</td><td>商城小程序 18,000—45,000 元（昆明）</td><td>多商户/分销 55,000—120,000 元起（江门）</td></tr><tr><td><b>外贸独立站</b></td><td>模板 3,000—8,000 元</td><td>半定制 10,000—25,000 元</td><td>全定制 25,000—80,000 元，复杂促销 60,000 元以上</td></tr><tr><td><b>AI 智能体</b></td><td>Dify 专业版 $59/月，n8n Starter €20/月</td><td>验证型 3—15 万元</td><td>业务级 15—60 万元（企业级 60—200 万元+）</td></tr><tr><td><b>模板站</b></td><td>SaaS 360—4,998 元/年（凡科/阿里云万小智）</td><td>WordPress 定制 5,000—15,000 元</td><td>外包定制 15,000—30,000 元起（syour）</td></tr><tr><td><b>年维护 / 代运营</b></td><td>基础维护 1,200—3,600 元/年（昆明）</td><td>维护费按开发费 10%—20%/年（PHP 指南）</td><td>维护 4,800—18,000 元/年（江门），智能体年服务费 15%—30%</td></tr></tbody></table><h2 class="section">五、接单切入点</h2><div class="entry"><h3>AI 类 4 条→6 条回升：RAG 留守、图像生成与 Agent 回归，可打包“知识库 + 产品图 + Agent”组合</h3><p>DeepAttract 与 AI 产品图生成系统双双回归，Agent 项目 hermes-nodejs 新上榜，RAG 向量存储连续留守；AI 类虽仍只有 6 条，但回归项与新上榜项指向明确：知识库 + 图像生成 + Agent 开发仍是可打包的组合。</p><p><b>第一步：</b>用 Dify 搭一个带 RAG 的行业知识库演示，再加一页“AI 产品图生成”示例（输入产品图出营销图），截图与报价（验证型 3—8 万元）挂到客栈作品栏。</p></div><div class="entry"><h3>政务类大换血：水库双平台下榜，能源水利巡检新三角接力</h3><p>水库监测双平台、银行类、低代码/BPM 全部下榜，水文在线整编、无人机智能库房及充电、变电站智能巡检同日新上榜，物联网监测项目留守；水利监测热点一日游，但巡检方向立刻由能源水利新三角接力，采集、监测、大屏一条线仍在。</p><p><b>第一步：</b>用 n8n + 数据大屏模板做一个“巡检数据采集 → 阈值告警 → 每日简报”演示（水文/变电站二选一），报价单上加“物联网监测 + 数据大屏 8—25 万元”一行。</p></div><div class="entry"><h3>小程序类 8 条→16 条翻倍：教育与企业服务类小程序成新增主力，猪八戒 TOP12 跌 ¥20 结束连涨</h3><p>新东方在线考试系统、涂乐定制、iF 小程序及后台管理、艾老结伴新上，影院购票双平台一日游下榜；猪八戒榜单 TOP4/TOP5 互换（¥999 升至 TOP4，¥500 退至 TOP5），TOP12 由 ¥231 跌至 ¥211 结束两日连涨，TOP7 ¥4,800 连续十二日守榜。</p><p><b>第一步：</b>用 uni-app 做一个在线考试小程序模板（含题库、组卷、成绩统计），报价 18,000—30,000 元；小程序报价单保留“AI 功能包：+1,500—3,500 元”与“源码交付”两行加价项。</p></div><div class="compact" style="margin-top:20px;color:var(--muted);font-size:13.5px">数据来源与局限说明：程序员客栈分类页今日 curl 成功（200，约 132KB），页面为开发者名片轮换（30 张名片、85 个作品链接，含“更多作品集”与 1 篇技术文章已剔除），可见案例标题非需求帖，需求量为作品标题计数、无预算数字；兼职程序员总数 1,282,696 位（较 12 月 3 日 1,282,292 增加 404）；按月雇佣价 6,525—26,100 元/月，主流 10,875 元/月（6 张）与 17,400 元/月（6 张）并列第一，分布 6525×3、8700×3、10875×6、13050×3、15225×2、16312×1、16530×1、16965×1、17400×6、21750×3、26100×1，17,400 元/月由 5 张涨至 6 张，6,525 元/月由 5 张降至 3 张，13,050 与 21,750 元/月由 2 张涨至 3 张，15,225 元/月由 1 张涨至 2 张，16,312 元/月回归，16,530 元/月新出现，18,487 元/月出榜，32,625 与 43,500 元/月高价档双双出榜，30,450 元高价档连续十一日缺席；猪八戒首页今日 curl 成功（200，约 258KB），小程序开发热销榜 TOP15：TOP1 ¥3,950、TOP2 ¥1,000、TOP3 ¥988 不变，TOP4/TOP5 互换（¥999 服务由 TOP5 升至 TOP4，¥500 服务由 TOP4 退至 TOP5），TOP6 ¥3,800、TOP7 ¥4,800、TOP8 ¥199、TOP9 ¥3,500、TOP10 ¥390、TOP11 ¥1,680 不变，TOP12 由 ¥231 跌至 ¥211（结束两日连涨），TOP13 ¥889、TOP14 ¥800、TOP15 ¥688 不变，区间仍 ¥199—¥4,800；TOP7 ¥4,800 连续十二日守榜；任务大厅仍被滑块验证拦截，今日未取到猪八戒需求帖；报价口径沿用 136ok、syour、61f2 三份 2026 指南与酷盾区域价差指南，非平台成交价，仅供接单定价参考。</div><footer>数据来源：程序员客栈 / 猪八戒等平台公开需求、市场公开报价 · 仅供接单参考，不构成承诺</footer>
+</div><script>
+const ARCHIVE_DATES=["2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13"];const CURRENT_DATE="2026-12-04";
+document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
+</script></body></html>
