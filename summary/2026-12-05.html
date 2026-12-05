@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>四栏简洁总结 · 2026-12-05</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.muted{color:var(--muted);font-size:13.5px}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<header class="hero"><div class="hero-top"><div><h1>四栏简洁总结 · 2026-12-05</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 · 每日更新</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-05" value="2026-12-05"></div></div></header>
+<nav class="sitenav"><a href="../">门户首页</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a><a href="../summary/" class="active">简洁总结</a></nav>
+<div class="lede"><b>一句话定调：</b>15 天冻结终结，日榜 11 个中 10 个新上榜；Orca 周增 14,211 空降周榜第一，Nod 跌出周榜前 14；接单 AI 类 6 条→9 条、政务 28 条，RAG 向量存储连续留守；模型纠错：12-04 实际有 2 个新发布、今日无新发布，Qwen4-35B-A3B 登顶 HF 趋势；本周定主攻线明天周日截止，今天只做一件事：跑通 demo、出样品。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-05.html">GitHub 分析报告 2026-12-05 →</a></h3><ul>
+<li>日榜 11 个中 10 个新上榜，仅 cursor/plugins 留榜，单日新增合计 +2,211 star。mattpocock/skills +694 / 339,554 回榜首；吴恩达的 openworker +297 / 20,419 新上榜第 4；生成式 UI 的 openui +231 / 17,208 新上榜。</li>
+<li>周榜：Orca（stablyai/orca）周增 +14,211 空降第一，卖点是“用已有的 Claude Code / Codex 订阅跑一队 bot”；Claude-BugHunter +9,864 第二，superpowers +6,175 第三；Nod 跌出周榜前 14。</li>
+<li>收藏仓 257 个，124 个 24 小时内有动态，33 个仓库发 52 个新版本：creatorhub v0.9.0（接抖音官方 CLI）；litellm v1.113.0-rc.2；kubernetes v1.38.0-rc.0；freellmapi v0.16.63/64；TradingAgents v1.0.2。</li>
+<li>NanmiCoder/MediaCrawler 宣布永久停止维护并归档，在用它抓小红书 / 抖音数据要尽快找替代；OmniRoute v3.8.55 在途，新增 6 个带免费额度的 provider，等正式发版后再升级（服务器仍在 3.8.51）。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-05.html">网站需求接单分析 2026-12-05 →</a></h3><ul>
+<li>客栈 30 张名片、80 个作品：政务 / 行业系统 28 条（昨日 35 条），9 项留守、19 项新上榜，MES / ERP 与制造解算成新方向；AI 类 9 条（昨日 6 条），RAG 向量存储连续留守，跨境电商 AI 运营中台、B2B 智能销售 Agent、AI Wiki 知识库、AutoGen 多智能体广告投放新上榜；小程序 / App 24 条（昨日 16 条）全部新上，招聘、预约、家政、报价类成新增主力；品牌官网 2 条、电商 2 条双双回落；外贸独立站连续十五日未见。</li>
+<li>值得跟进：RAG 向量存储（连续留守）+ 跨境电商 AI 运营中台 + B2B 智能销售 Agent + AI Wiki 企业知识库系统 + AutoGen 多智能体广告投放，验证型 3—15 万元。</li>
+<li>猪八戒：TOP7 ¥4,800 连续十三日守榜；TOP5 跌 ¥280（¥500→¥220）、TOP10 涨 ¥170（¥390→¥560）；按月雇佣主流 17,400 元/月独占第一；兼职程序员总数 1,283,060 位（较昨日 +364）。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-05.html">超级个人机会执行 2026-12-05 →</a></h3><ul>
+<li><span class="tag">约 1 小时</span>Nod 本地部署：接好邮箱与日历，跑通 3 个真实场景（邮件、日程、资料整理），记下安装坑点与耗时。</li>
+<li><span class="tag">约 1 小时</span>Orca 跑通：本机用一个订阅跑 2 个 bot 的真实任务，先核查各家服务条款对共享订阅的限制（新入库 opp-066，周增 14,211 断层领跑）。</li>
+<li><span class="tag">约 1 小时</span>短视频代做：用 autoclip v1.6.7 给 1 条公开长视频出 3 条短视频样品，发视频号 / B 站验流量，同步试 creatorhub v0.9.0 接抖音官方 CLI 的发布链路。</li>
+<li><span class="tag">约 1 小时</span>合规检查代做：在 Claude Code 里跑通 guard，整理 128 条驳回模式成一页检查清单，给 3 个独立开发者免费跑收反馈。</li>
+<li><span class="tag">约 1 小时</span>企业 skill 定制：跑通 diagram-design 与 last30days-skill，录 1 条中文演示视频，整理一页“企业 skill 定制”服务清单（唯一有报价锚 2,000–5,000 元/包）。</li>
+<li>机会池待启动 65 项、进行中 0、已完成 1，新入库 Orca（opp-066）；本周定主攻线（11/30–12/06）明天周日收口，三条旧线全部跌出日榜、进入兑现期。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-05.html">大模型研究日报 2026-12-05 →</a></h3><ul>
+<li>纠错：12-04 实际有 2 个新发布（Sico-GUI、NVIDIA-Nemotron-3.5-Bolt-E2B），昨日日报误记“无新发布”；12-05 今日五类格子均为空、无新发布。</li>
+<li>Qwen4-35B-A3B 冲上 HF 趋势第 1（33,535 下载 / 4,338 点赞），unsloth GGUF 一天 357 万次下载，Qwen4 衍生版包揽趋势前 30 中 6 席；Qwen3.8-27B 下载量连续第八降（-115,102，未核实）。</li>
+<li>SuperCLUE Latest Update 仍 Dec 3，总榜仍 Nov 2026 版；MTEB 三榜前 5 均不变；下一发布预估窗口：Google Dec 6–14（约 99%）、OpenAI Dec 7–18（约 95%），均为 thehype 估算、非官宣。</li>
+</ul></div>
+
+<p class="muted">数据来源：四份日报原文（GitHub / 接单 / 机会 / 模型），数字均引自当日报告；未核实处已在原文标注。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
