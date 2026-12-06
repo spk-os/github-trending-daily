@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>四栏简洁总结 · 2026-12-06</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.muted{color:var(--muted);font-size:13.5px}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<header class="hero"><div class="hero-top"><div><h1>四栏简洁总结 · 2026-12-06</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 · 每日更新</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-06" value="2026-12-06"></div></div></header>
+<nav class="sitenav"><a href="../">门户首页</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a><a href="../summary/" class="active">简洁总结</a></nav>
+<div class="lede"><b>一句话定调：</b>Qwen4 发布引爆本地推理工具链，unsloth、omlx、Strata 同日新上榜；orca 周增 14,537 仍断层第一，BugHunter 跌出周榜；接单 AI 类 9 条→11 条、外贸独立站时隔十六日重现；模型 12-05、12-06 均无新发布，Qwen4 守住 HF 趋势第一；今天是本周（11/30–12/06）收口日。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-06.html">GitHub 分析报告 2026-12-06 →</a></h3><ul>
+<li>日榜 14 个中 8 个新上榜，单日合计 +6,931 star。awesome-design-md +1,600 / 134,843 排第一；mattpocock/skills +1,125 / 340,508 第二；生成式 UI 的 openui +964 / 18,237；Strata +804 / 52,023。</li>
+<li>Qwen4 主线：发布当天 unsloth、omlx、Strata 三款本地推理工具同日新上日榜，llama.cpp 回榜；unsloth 称 Qwen4 35B-A3B 起步约 9.3GB 显存即可跑，Strata 三天三版到 v0.2.28。</li>
+<li>周榜：orca（stablyai/orca）周增 +14,537 仍断层第一，superpowers +5,922 第二，diagram-design +4,816 第三；Claude-BugHunter 跌出周榜，安全红队热度一周见顶回落。</li>
+<li>收藏仓 257 个，97 个 24 小时内有动态，19 个仓库发 38 个新版本：litellm v1.108.26 LTS；freellmapi v0.16.65/66 跟进 Qwen4；deepseek-harness 新增 SSH 远端沙箱。MediaCrawler 已删库停更，在用它抓小红书 / 抖音数据要尽快找替代；OmniRoute v3.8.56 分支在途，服务器仍在 3.8.51，等正式版再升级。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-06.html">网站需求接单分析 2026-12-06 →</a></h3><ul>
+<li>客栈 30 张名片、79 个作品：政务 / 行业系统 27 条（昨日 28 条），6 项留守、21 项新上榜，光学镜片 ERP、停车云平台、两家渗透测试成新方向；AI 类 11 条（昨日 9 条），5 项留守、6 项新上榜，企业级 RAG 客服、AI 经营助手、律衡 Agent 接力；小程序 / App 20 条（昨日 24 条），电竞、卡牌训练、托育成新增主力；品牌官网 6 条（昨日 2 条）回暖；电商 4 条（昨日 2 条）；外贸独立站时隔十六日重现。</li>
+<li>值得跟进：企业级智能客服与知识库系统（RAG）+ AI 企业经营助手 + 律衡 Agent + B2B 智能销售 Agent + 跨境电商 AI 运营中台，验证型 3—15 万元。</li>
+<li>猪八戒：TOP7 ¥4,800 连续十四日守榜；TOP13 微涨 ¥2（¥211→¥213）；按月雇佣主流由 17,400 元/月换成 10,875 元/月；兼职程序员总数 1,283,365 位（较昨日 +305）。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-06.html">超级个人机会执行 2026-12-06 →</a></h3><ul>
+<li><span class="tag">约 1 小时</span>Qwen4 本地部署包（opp-067，今日最热）：本机跑通 unsloth + Qwen4 35B-A3B，录一屏“9.3GB 显存跑 35B”的演示视频发 B 站 / 视频号验流量。</li>
+<li><span class="tag">约 1 小时</span>Orca（opp-066）：按合规做法改 demo 方案——客户自有订阅装在他自己机器上、一次性部署教学，demo 前关掉遥测，先核查各家服务条款。</li>
+<li><span class="tag">约 1 小时</span>品牌 DESIGN.md 定制（opp-069）：拿 awesome-design-md 里 3 个品牌的设计文件做拆解，出“DESIGN.md 定制服务”价目（500–2,000 元/套），先给熟人客户免费做一套当案例。</li>
+<li><span class="tag">约 1 小时</span>nod（opp-063）：本地部署跑通 3 个真实场景（邮件、日程、资料整理），对照 orca 定代部署主推哪个。</li>
+<li><span class="tag">约 1 小时</span>合规检查代做（opp-057）：在 Claude Code 里跑通 guard，整理 128 条驳回模式成一页检查清单，给 3 个独立开发者免费跑收反馈。</li>
+<li>机会池待启动 68 项、进行中 0、已完成 1，新入库 opp-067/068/069；本周（11/30–12/06）今天收口。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-06.html">大模型研究日报 2026-12-06 →</a></h3><ul>
+<li>12-06 与 12-05 均无新发布（thehype 五类格子均为空）；12-04 仍为 2 款（Sico-GUI、NVIDIA-Nemotron-3.5-Bolt-E2B）。</li>
+<li>Qwen4-35B-A3B 守住 HF 趋势第 1（63,617 下载 / 5,243 点赞，较昨日 +30,082 / +905），unsloth GGUF 一天再涨 384 万次到 742 万，Qwen4 衍生版占趋势前 30 的 8 席。</li>
+<li>SuperCLUE Latest Update 仍 Dec 3，总榜仍 Nov 2026 版；MTEB 三榜前 5 均不变；下一发布预估窗口：Google Dec 7–15（约 99%）、OpenAI Dec 8–19（约 95%），均为 thehype 估算、非官宣。</li>
+</ul></div>
+
+<p class="muted">数据来源：四份日报原文（GitHub / 接单 / 机会 / 模型），数字均引自当日报告；未核实处已在原文标注。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
