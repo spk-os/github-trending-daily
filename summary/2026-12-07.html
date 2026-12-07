@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>四栏简洁总结 · 2026-12-07</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.muted{color:var(--muted);font-size:13.5px}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<header class="hero"><div class="hero-top"><div><h1>四栏简洁总结 · 2026-12-07</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 · 每日更新</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-07" value="2026-12-07"></div></div></header>
+<nav class="sitenav"><a href="../">门户首页</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a><a href="../summary/" class="active">简洁总结</a></nav>
+<div class="lede"><b>一句话定调：</b>icm-architect 单日 +2,723 带火 agent 工作区结构化，本地推理占日榜三分之一，orca 周增 15,240 仍断层第一；接单政务升至 38 条、AI 类 10 条且仅 RAG 留守；模型连续三天无新发布，AA 补齐 12 月新品分数，Qwen4 衍生版占 HF 趋势前 30 的 11 席；本周先用 3 个样品验证付费。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-07.html">GitHub 分析报告 2026-12-07 →</a></h3><ul>
+<li>日榜 12 个中 4 个新上榜，单日合计 +8,275 star。icm-architect +2,723 / 7,337 为增速王，无新版且推送停在 10-24；Strata +1,170、openui +1,056。</li>
+<li>本地推理占日榜 4/12：Strata、unsloth、omlx、basalt 全部适配 Qwen4-35B-A3B，约 9.3GB 起跑是共同卖点；分工为全硬件一键装、训练加推理、Apple Silicon 与 Blackwell。</li>
+<li>周榜 orca 周增 +15,240 / 160,301 仍断层第一，Claude-BugHunter +7,983 第二，awesome-design-md +5,939 第三；wacrm fork 7,462 超过 star 3,590，模板落地信号强。</li>
+<li>收藏仓 257 个，99 个有提交动态，36 个新版本：OmniRoute v3.8.55 正式发布（服务器仍在 v3.8.51，升级前先确认网关状态）；qwen-code v0.29.5；freellmapi v0.16.67；Apollo v3.1.0。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-07.html">网站需求接单分析 2026-12-07 →</a></h3><ul>
+<li>客栈 30 张名片、85 个作品，仅 15 项留守、70 项新上榜：政务 / 行业系统 38 条，水库监测、地理信息、SCADA、无人机监控成新方向；AI 类 10 条，仅 RAG 向量存储留守，AI 知识库问答、自动化脚本、数据采集分析接力；小程序 / App 16 条、品牌官网 2 条、电商 7 条、工具 12 条，外贸独立站今日未见。</li>
+<li>值得跟进：AI 知识库问答 + 自动化脚本 + 数据采集分析（验证型 3—15 万元）；水库监测、SCADA、无人机监控与数据驾驶舱（标准业务站 8—25 万元）；nezha 运维与数据采集脚本（小工具 3,000—15,000 元）。</li>
+<li>猪八戒 TOP7 ¥4,800 连续十五日守榜，区间 ¥108—¥4,800；按月雇佣主流 17,400 与 6,525 元/月并列第一，兼职程序员总数 1,283,697 位（较昨日 +332）。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-07.html">超级个人机会执行 2026-12-07 →</a></h3><ul>
+<li><span class="tag">约 1 小时</span>拿日报流程做 agent 工作区样板：目录结构加 Markdown SOP 整理成一页案例，标价 2,000–5,000 元/包（opp-070，今日新入库）。</li>
+<li><span class="tag">约 1 小时</span>上架 n8n 单流程固定价包（400–800 美元），写清交付范围与不含项，流程选线索入 CRM 或发票 OCR（opp-007）。</li>
+<li><span class="tag">约 1.5 小时</span>备 50 条 FAQ 做 RAG 客服 7 天试跑 demo，报价拆搭建费加月维护，不只卖年费转售（opp-029）。</li>
+<li><span class="tag">约 1 小时</span>本机跑通 unsloth 加 Qwen4 35B-A3B，录一屏演示并记录速度与显存数据（opp-067）。</li>
+<li><span class="tag">约 1 小时</span>本地跑通 wacrm 录 3 分钟演示，先核 WhatsApp 官方 API 与封号规则（opp-068）。</li>
+<li>机会池待启动 69 项、进行中 0、已完成 1；本周（12/07–12/13）不新开战线，用 agent 工作区案例页、n8n 固定价包、RAG 客服试跑 demo 验证付费。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-07.html">大模型研究日报 2026-12-07 →</a></h3><ul>
+<li>12 月 7 日无新发布，12 月 5、6 日亦为空，连续三天无新发布；最近发布仍是 12 月 4 日 2 款与 12 月 3 日 5 款。</li>
+<li>AA 更新至 12-06 版 75 条：MiniMax-M4 47 分、GLM-5.4（max）42 分、Step 5 40 分、Amazon Ergo 38 分、Qwen4 35B A3B（xhigh）25 分新入；榜首仍 Claude Fable 5.2（max）65 分。</li>
+<li>Qwen4-35B-A3B 守住 HF 趋势第 1（页面约 103k 下载 / 5.88k 点赞），衍生版占前 30 的 11 席；unsloth GGUF 约 11.2M 次第 3。SuperCLUE 仍 Dec 3 版，MTEB 三榜前 5 不变。</li>
+<li>下一发布预估窗口再后移 1 天：Google Dec 8–16、OpenAI Dec 9–20、Qwen Dec 9–20，均为 thehype 估算、非官宣。</li>
+</ul></div>
+
+<p class="muted">数据来源：四份日报原文（GitHub / 接单 / 机会 / 模型），数字均引自当日报告；未核实处已在原文标注。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
