@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>一周总结报告 · 2026-12-14 至 2026-12-20</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--good:#1a7f37;--warn:#9a6700}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+header.hero h1{margin:0 0 8px;font-size:30px}header.hero .meta{color:var(--muted);font-size:14px}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}.card ul{margin:0;padding-left:20px}.card li{margin-bottom:8px}.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.tag.good{color:var(--good);border-color:var(--good)}.tag.warn{color:var(--warn);border-color:var(--warn)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.grid .card{margin-bottom:0}
+.muted{color:var(--muted);font-size:13.5px}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<header class="hero"><h1>一周总结报告 · 2026-12-14 至 2026-12-20</h1>
+<div class="meta">首期周报 · GitHub / 接单 / 机会 / 模型四栏日报 + 免费资源的周度提炼：趋势、变化、证据、待决策、下周行动</div></header>
+<nav class="sitenav"><a href="../">门户首页</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a><a href="../summary/" class="active">简洁总结</a></nav>
+
+<div class="lede"><b>一句话定调：</b>本周最重要的变化是「连接器与审计」从热度变成有支付证据的生意——托管型 MCP 出现 A 级 MRR 个案、OpenAI 官方插件清单标准化分发面；对超级个人路线意味着：别再扩机会池，下周只验证一条能收月费的连接器/自动化订阅线。</div>
+
+<h2 class="section">本周数据覆盖</h2>
+<div class="card"><ul>
+<li>四栏日报（GitHub、接单、机会、模型）与每日简洁总结 12-14 至 12-20 共 7 天全部齐全，无缺日；免费资源状态核查至 12-20。</li>
+<li>机会台账：周一（12-14）口径 pending 75 / active 0 / done 1 → 周日（12-20）pending 79 / active 0 / done 1；本周新入库 5 项（opp-076 至 opp-080），active 仍为 0。</li>
+<li>证据口径：Star 只算 D 级热度；平台预算/报价是 B 级需求证据；只有支付可验证收入算 A 级。</li>
+</ul></div>
+
+<h2 class="section">GitHub · 持续热的方向</h2>
+<div class="grid">
+<div class="card"><h3>Skills 与插件分发标准化</h3><ul>
+<li>openai/plugins 日增 12-17 +620 → 12-18 +1,248 → 12-19 +1,136（总星 12,013）：官方把插件清单+MCP+skills 定为标准分发面。</li>
+<li>mattpocock/skills 连续三天日增 +1,347/+1,243/+1,170，总星 353,078；gemini-skills 周增 +1,508。通用 skills 免费化，机会转到行业流程与安全审计。</li>
+</ul></div>
+<div class="card"><h3>视频流水线与成本治理</h3><ul>
+<li>heygen-com/hyperframes 日增 +1,514（12-15）、+3,193（12-16）、+2,118（12-17），总星破 10.8 万；cinetic 12-20 日增 +1,319。卖点在模板与月度出片，不在低价单条。</li>
+<li>mksglu/context-mode 日增 +1,059（12-14）、+1,527（12-15），与 ponytail 组成「减上下文+减代码」；省 token 可量化，是审计订阅的组件。</li>
+</ul></div>
+<div class="card"><h3>收藏仓版本与风险</h3><ul>
+<li>每天扫描约 260 个收藏仓，新版本 50–66 个/天；Orca 一周连发 v1.4.310→v1.4.315，qwen-code 至 v0.30.8。</li>
+<li><span class="tag warn">需手动处理</span>cc-switch v4.0.57（12-17）提示 Kimi For Coding 的 k3/k3-256k 已于 12-18 20:00 下线，已添加供应商需手动换到 K3.1 Pro。</li>
+<li>anarlog（本地优先会议 AI）12-20 日增 +595、总星 11,105；中文转写质量未核实。</li>
+</ul></div>
+</div>
+
+<h2 class="section">接单 · 需求结构与价格锚点</h2>
+<div class="card"><ul>
+<li>量：程序员客栈可见作品 85（12-14）→ 89（12-17 峰值）→ 80（12-20），每日轮换率 53%–76%；行业系统全周居首（34→38→29 条），AI 类 11–15 条徘徊，品牌官网仅 1–4 条。</li>
+<li>价：按月雇佣主流档全周多为 17,400 元/月，12-20 降到 10,875 元/月（8 张），区间 6,525—26,100 元/月；猪八戒热销区间 ¥108—¥4,800 → ¥150—¥4,800。均为 B 级报价锚，非成交收入。</li>
+<li>反复出现的最值得跟进需求：跨境商品本地化流水线（12-15/18/19/20 多次上榜或留守）、企业 RAG 知识库（几乎天天在榜）、TradeFlow 外贸询盘（12-15 新上、12-17 回榜）。</li>
+<li>新信号：12-20 飞书差旅报销全链路审计、多跨境海运物流轨迹同步新上，均评 88 分主推——审计与连接器在需求侧同样冒头。</li>
+</ul></div>
+
+<h2 class="section">机会 · 证据与主推线</h2>
+<div class="card"><ul>
+<li><span class="tag good">主推 86 分 · A 级</span>托管型 MCP 连接器订阅（opp-078，12-16 入库）：Advanced GSC MCP 经 TrustMRR/Stripe 验证 $4,721/月 MRR、145 订阅（收入非利润）；谁付钱=懒得自部署的个人与小团队，报价 $19–49/月，续费靠数据源适配与配额；风险是厂商原生连接器免费挤压。</li>
+<li><span class="tag good">主推 88 分 · B 级</span>跨境本地化+询盘自动化订阅：客栈反复可见需求；外贸/跨境商家付钱，先卖 3,000–5,000 元 7 天付费验证，转 3,000–8,000 元/月；风险是获客与平台接口权限。</li>
+<li><span class="tag good">主推 87–88 分 · B 级</span>企业 RAG 实施+长期运维：验证型实施 3–15 万元、年运维为实施费 15%–30%；企业 IT/业务部门付钱，续费靠知识更新与审计；风险是销售周期长、需案例背书。</li>
+<li><span class="tag good">主推 76–88 分</span>审计订阅族：CI 安全门禁+季度审计（opp-079，76 分，D 级，接入 8,000–20,000 元+季度 6,000–12,000 元待访谈验证）；企业 Skills/MCP 安全审计 80 分；飞书差旅报销审计 88 分（B 级）。</li>
+<li>本周新证据：A 级新增 Stencil AI $48,630 MRR、Deeplead $39,978 MRR（垂直微 SaaS，12-17）、GETebook.ai $13,251 MRR（数字产品，12-18，只作获客入口）；B 级 GEO retainer 公开报价中位 $6,850/月（研究方卖 GEO，国内价未验证）。</li>
+<li>观察不占主推位：libredesk 客服台 60 分（opp-076）、HyperFrames 视频模板 62 分（opp-077）、私有会议 AI 67 分（opp-080），均为 D 级热度，须有人愿付费才升级。</li>
+</ul></div>
+
+<h2 class="section">模型 · 发布、价格与工具链影响</h2>
+<div class="card"><ul>
+<li>DeepSeek V4.1-Flash-1214（12-14）同名同价换芯：API 名 deepseek-flash 与价格不变（输入 $0.3/输出 $1.2 每百万 token，空闲半价，二手报道转述官方）；自报 Terminal-Bench 4.1 39.2→61.1，未独立复核。网关若走该名，等于免费升级，值得复测。</li>
+<li>GPT-6.3 Astra（max）AA 64 分入榜第 2（12-14），距榜首 Fable 5.2（65）1 分；AA 全周前 15 基本不变，SuperCLUE 仍 Nov 2026 版。</li>
+<li>低价执行层新候选：Mistral 5 Flash/Nano Preview（12-17，开放权重，API $0.21/$0.60 起）；字节 Seed 2.2 Turbo/Coze-2.2-turbo 3/15 元每百万 token（12-16）。中文/编程实测未核实，纳入比价再定主力。</li>
+<li>本地 Agent 选项：Meta Muse Glimmer 1.5-30B 开放权重（Apache 2.0，1M+ 上下文），GGUF Q4 版 15.7GB，16GB 档可试；决策模型 12-15 三连发（NVIDIA/书生/Google），暂不影响现有网关。</li>
+<li>直接影响：Kimi k3/k3-256k 已于 12-18 20:00 下线，cc-switch 供应商需手动换 K3.1 Pro；其余网关模型本周无价格/额度下线变化（未核实处已标注）。</li>
+</ul></div>
+
+<h2 class="section">免费资源 · 周变化与当前 Top 5</h2>
+<div class="card"><ul>
+<li>周变化：Trae CN 签到下调确认（免费 50 积分/天、会员 150/天，12-19 官方社区再确认）；Kuka-T 已关窗，同模型改走火山方舟 3/15 元每百万 token；WorkBuddy Hy4 flash 免费延期至 12-31（剩 11 天）；OpenCode 免费名单口径 10–12 个，Ember 状态存疑、以 /models 显示为准。</li>
+<li><b>Top 1 OpenCode</b>：免费，10 个免费 chat 模型（含 DeepSeek V4.1 Flash Free、Hy4 flash Free），日上限未公布；仅客户端内可用，名单随时轮换。结论：编程主力，敏感代码走零留存两款。</li>
+<li><b>Top 2 WorkBuddy 国际版 Free</b>：每月 100+新用户 250（14 天）、桌面签到 25/日，Hy4 flash 免费至 12-31；单任务消耗不透明。结论：按天排任务用满到年底。</li>
+<li><b>Top 3 Trae CN</b>：每月登录 500 积分+签到 50/天（会员 150），31 天有效，国内强模型齐全。结论：免费档日常可用，会员续费按 150/天重算。</li>
+<li><b>Top 4 Cloudflare Workers/Pages/AI</b>：Workers 100k 请求/日、Pages 500 构建/月、Workers AI 10,000 Neurons/日。结论：样品站与轻量 API 最佳免费托管。</li>
+<li><b>Top 5 OpenRouter :free + Groq</b>：50 次/日与 1,000 次/日（上限 200K token/日）。结论：脚本兜底组合，不做唯一通道。</li>
+</ul></div>
+
+<h2 class="section">本周结论与待决策</h2>
+<div class="card"><ul>
+<li>选一条 active 线：台账 pending 已涨到 79、active 仍为 0；建议在「托管 MCP 连接器（86 分，A 级证据）」与「跨境本地化验证包（88 分，B 级需求）」中只选一条先跑付费验证，其余冻结新增入库。</li>
+<li>确认 cc-switch 里 Kimi 供应商是否已手动换到 K3.1 Pro（k3 已于 12-18 20:00 下线），避免网关静默失败。</li>
+<li>WorkBuddy Hy4 flash 免费 12-31 到期、Trae 会员按 150/天新口径：年底前决定免费组合是否续费或转 API 按量。</li>
+</ul></div>
+
+<h2 class="section">下周行动（最多 3 条）</h2>
+<div class="card"><ul>
+<li><b>跨境付费验证获客</b>：访谈 5 家跨境商家/货代，报 3,000–5,000 元 7 天验证价。预计耗时：2 天。成功标准：≥1 家付费或明确报价反馈。止损线：5 家无人付费即降级该线，不先开发。</li>
+<li><b>托管 MCP 试用邀请</b>：定 1 个数据源+一页 $19–49/月定价，发 5 个试用邀请。预计耗时：2 天。成功标准：1 个付费订阅或 3 个明确试用意向。止损线：7 天无试用意向即换数据源，连续 2 个无人付费降级观察。</li>
+<li><b>Skills 安全审计样例</b>：审计 20 个公开 skill 出一页风险清单，发 3 个研发团队问 3,000–5,000 元付费验证。预计耗时：1 天。成功标准：≥1 次付费验证意向。止损线：5 个访谈无人愿付即降级，不先建平台。</li>
+</ul></div>
+
+<p class="muted">数据来源：2026-12-14 至 2026-12-20 四栏日报与每日简洁总结原文、机会台账汇总、免费资源状态（核查 2026-12-20）；数字均引自当日报告，未核实处已标注。Star 为 D 级热度，平台报价为 B 级需求证据，均不等于收入。</p>
+</div></body></html>
