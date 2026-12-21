@@ -1,32 +1,44 @@
 {
- "github": {
-  "title": "GitHub 分析报告",
-  "desc": "Star/Fork 仓库动态 + Trending 深度分析，每日更新",
+ "summary": {
+  "title": "每日总结",
+  "desc": "GitHub、接单、机会、模型四栏浓缩，加免费资源报告",
   "latest": "2026-12-21",
-  "path": "github/"
+  "path": "summary/",
+  "cadence": "每天"
+ },
+ "weekly": {
+  "title": "一周总结",
+  "desc": "一周趋势、变化、证据、待决策与下周行动",
+  "latest": "2026-12-20",
+  "path": "summary/weekly.html",
+  "cadence": "每周日"
+ },
+ "github": {
+  "title": "GitHub 分析",
+  "desc": "收藏仓库动态与 Trending 深度分析",
+  "latest": "2026-12-21",
+  "path": "github/",
+  "cadence": "每天"
  },
  "orders": {
-  "title": "网站需求接单分析报告",
-  "desc": "网站类外包需求扫描、价格区间与接单切入点，每日更新",
+  "title": "接单分析",
+  "desc": "外包需求、价格区间与接单切入点",
   "latest": "2026-12-21",
-  "path": "orders/"
+  "path": "orders/",
+  "cadence": "每天"
  },
  "opportunities": {
-  "title": "超级个人机会执行",
-  "desc": "机会池状态 + 每日行动清单，执行导向",
+  "title": "机会执行",
+  "desc": "机会池状态、证据分级与每日行动",
   "latest": "2026-12-21",
-  "path": "opportunities/"
+  "path": "opportunities/",
+  "cadence": "每天"
  },
  "models": {
-  "title": "大模型研究日报",
-  "desc": "大模型全景指南 + 每日新模型、新榜单与本地可玩清单",
+  "title": "模型研究",
+  "desc": "大模型全景指南与每日模型变化",
   "latest": "2026-12-21",
-  "path": "models/"
- },
- "summary": {
-  "title": "四栏简洁总结",
-  "desc": "GitHub / 接单 / 机会 / 模型四份日报的一页浓缩，每天一句话定调 + 今日行动",
-  "latest": "2026-12-21",
-  "path": "summary/"
+  "path": "models/",
+  "cadence": "每天"
  }
 }
