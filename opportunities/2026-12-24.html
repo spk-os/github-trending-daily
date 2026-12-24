@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>超级个人机会执行 · 2026-12-24</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--green:#1a7f37}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.compact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:14.5px;color:#333;margin-bottom:14px}
+.statrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-bottom:8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;text-align:center}
+.stat .num{font-size:28px;font-weight:700;color:var(--accent)}
+.stat .lbl{font-size:13px;color:var(--muted)}
+.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px;margin-bottom:12px;display:flex;gap:14px;align-items:flex-start}
+.task .box{flex:none;width:20px;height:20px;border:2px solid var(--line);border-radius:6px;margin-top:4px}
+.task.done .box{background:var(--green);border-color:var(--green)}
+.task.done .tt{text-decoration:line-through;color:var(--muted)}
+.task .tt{font-size:15px;font-weight:600}
+.task .meta{font-size:13px;color:var(--muted);margin-top:4px}
+.prog{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;margin-bottom:12px}
+.prog h3{margin:0 0 8px;font-size:16px}
+.prog .st{font-size:12.5px;border-radius:6px;padding:2px 10px;margin-left:8px;white-space:nowrap}
+.prog .st.doing{background:#ddf4ff;color:#0969da}
+.prog .st.pending{background:#f1f4f9;color:#555}
+.prog p{margin:6px 0;font-size:14px}
+.newitem{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 24px;margin-bottom:12px}
+.newitem h3{margin:0 0 6px;font-size:15.5px}
+.newitem p{margin:4px 0;font-size:14px;color:#333}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/" class="active">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div>
+<h1>超级个人机会执行</h1>
+<div class="meta">2026-12-24 · 机会池状态 + 每日行动清单</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-13" max="2026-12-24" value="2026-12-24"></div>
+</div></header>
+
+<h2 class="section">一、今日行动清单</h2><div class="compact" style="margin-top:0">今日优先验证模式1变体Agent评估与可观测运维订阅（76分主推）与模式6托管MCP连接器（86分主推）：前者用B级品类报价锚定价、后者有A级支付证据更新，判断标准只看访谈能否拿到付费定金或明确月费意向。</div><div class="task"><div class="box"></div><div>
+<div class="tt">用自有agent流程在MLflow 3.19.0跑通失败trace→评估数据集→回归测试全链路，出1页脱敏样例报告（写清失败类型与复测结果）</div>
+<div class="meta">预计 约2小时 · 来自：Agent评估与可观测运维订阅（opp-083，主推76分）</div></div></div><div class="task"><div class="box"></div><div>
+<div class="tt">带评估样例访谈3家已上线n8n/Dify/agent应用的团队，报价实施15,000–40,000元+3,000–8,000元/月，问是否愿付首月审计定金并记录原话</div>
+<div class="meta">预计 约1小时 · 来自：Agent评估与可观测运维订阅（opp-083，主推76分）</div></div></div><div class="task"><div class="box"></div><div>
+<div class="tt">给托管MCP试用邀请名单发1次跟进并约15分钟演示，报价19–49美元/月（待验证），目标拿到1个明确试用或付费意向</div>
+<div class="meta">预计 约45分钟 · 来自：托管型MCP连接器订阅（opp-078，主推86分）</div></div></div><div class="task"><div class="box"></div><div>
+<div class="tt">挑1个公开站用reverse-api-engineer跑通类型化客户端+MCP server样例并截一页演示，随后向2家跨境/SEO团队报价预售维护订阅</div>
+<div class="meta">预计 约2小时 · 来自：网站转API/MCP连接器维护订阅（opp-081，主推78分）</div></div></div><h2 class="section">二、机会池状态</h2><div class="statrow">
+<div class="stat"><div class="num">83</div><div class="lbl">待启动</div></div>
+<div class="stat"><div class="num">0</div><div class="lbl">进行中</div></div>
+<div class="stat"><div class="num">1</div><div class="lbl">已完成</div></div></div><h2 class="section">真实跑通的业务模式（证据分级）</h2><div class="newitem"><h3>模式1：企业AI落地实施（变体：Agent评估与可观测运维订阅）</h3><p><b>证据等级：</b>B</p><p><b>真实证据：</b>品类有公开报价（B级）：Langfuse Cloud Core 29美元/月、Pro 199美元/月、Enterprise 2,499美元/月（2026-09至11月多源核查其定价页）；MLflow 3.19.0于2026-12-21发布trace转回归测试能力。本服务收入未验证，不得称已跑通。</p><p><b>谁付钱：</b>已把n8n/Dify/agent应用上线、怕出错没人发现的中小团队，付的是评估集、回归测试与月度质量/成本报告，不是软件安装。</p><p><b>卖什么/报价：</b>报价锚实施15,000–40,000元一次性+3,000–8,000元/月（待验证，非成交价）；先卖首月付费审计，不先做平台。</p><p><b>交付与续费：</b>MLflow/Langfuse均为现成开源底座、Docker自托管，个人可独立交付；续费靠每月评估集更新、新失败转回归用例与成本复盘。</p><p><b>获客：</b>自有流程脱敏样例报告+定向访谈5家已上线AI应用的团队报价预售，靠样例与判断力获客。</p><p><b>风险/红队：</b>红队：开源免费、客户觉得自己搭就行是最大风险；评估集质量决定价值，LLM裁判本身也会误判，须保留人工复核。</p><p><b>与用户匹配：</b>n8n、Dify、网关、Docker全部对口；长期收入评分76分（持续24/30、规模化18/25、增长16/20、客单毛利10/15、匹配护城河8/10），结论主推。</p><p><b>7天验证：</b>7天内出失败trace→回归测试样例并访谈5家，目标1个付费定金或2个明确月费意向。</p><p><b>止损线：</b>2周无付费意向转观察，不为单一客户先行开发评估平台。</p></div><div class="newitem"><h3>模式6：Agent连接器/MCP/API工具（托管型MCP连接器订阅）</h3><p><b>证据等级：</b>A</p><p><b>真实证据：</b>A级支付证据更新：PlugKit经TrustMRR/Whop验证MRR由2026-12-22的23,116美元（454订阅、近30天收入20,333美元）升至12-23的24,500美元（约480订阅）；MRR与近30天收入分开计，收入不等于利润。</p><p><b>谁付钱：</b>已在用ChatGPT/Claude等助手、想让助手直接操作业务系统的创作者与中小团队，付的是零安装托管连接器与持续维护。</p><p><b>卖什么/报价：</b>同类定价49/97美元/月（PlugKit公开价）；本线报价锚19–49美元/月（待验证），用客户自有模型订阅、零推理成本。</p><p><b>交付与续费：</b>一个数据源做深、模板复用到同类客户，边际成本低；续费靠连接器持续可用与新工具增补，流失风险在平台政策变化。</p><p><b>获客：</b>插件目录上架只是货架：官方MCP Registry 2026-12-09已列87,000个server，必须叠加定向访谈与试用邀请获客。</p><p><b>风险/红队：</b>红队：目录极度拥挤、平台政策与目标系统条款是最大风险；只接授权数据源，不转售推理、不碰客户凭证明文。</p><p><b>与用户匹配：</b>网关、API集成、Docker是强项；长期收入评分86分（持续26/30、规模化22/25、增长17/20、客单毛利12/15、匹配护城河9/10），结论主推。</p><p><b>7天验证：</b>7天内选定1个数据源上架最小版并发出试用邀请，目标10个试用或1个付费订阅。</p><p><b>止损线：</b>7天无试用意向即换数据源，连续2个数据源无人付费则降级观察。</p></div><h2 class="section">三、新入库机会</h2><div class="newitem"><h3>Agent 评估与可观测运维订阅（MLflow 线）</h3><p>模式1企业AI落地实施变体（AI治理/评估审计订阅），证据B级为品类公开报价、本服务付费未验证；长期收入评分76分（持续24/规模化18/增长16/客单毛利10/匹配护城河8），结论主推；续费点是每月评估集更新、回归测试与成本复盘。</p></div><div class="newitem"><h3>无摄像头 WiFi 感知部署（RuView 线）</h3><p>模式2单行业产品化自动化订阅，证据D级未验证（精度与付费均未核实）；长期收入评分62分（持续18/规模化16/增长15/客单毛利8/匹配护城河5），结论观察；升级条件是访谈中有人愿付部署费或月运维费，否则冻结。</p></div><h2 class="section">四、本周目标</h2><div class="compact">本周（12/21–12/27）：拿到3次真实报价反馈，至少1个付费试点或1,000元/月以上订阅意向（MCP试用、评估审计、skills审计三选一先破冰）；无付费信号的线按止损线降级。</div><footer>机会来源：GitHub 趋势日报、每周赚钱机会简报 · 执行状态每日更新</footer>
+</div><script>
+const ARCHIVE_DATES=["2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-22","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13"];const CURRENT_DATE="2026-12-24";
+document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
+</script></body></html>
