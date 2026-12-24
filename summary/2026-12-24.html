@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>每日总结 · 2026-12-24</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--good:#1a7f37;--warn:#9a6700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.tag.good{color:var(--good);border-color:var(--good)}
+.tag.warn{color:var(--warn);border-color:var(--warn)}
+.muted{color:var(--muted);font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.grid .card{margin-bottom:0}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style><style id="portal-nav-style">.sitenav{display:flex;gap:8px;margin:0 0 24px;flex-wrap:wrap;align-items:center}
+.sitenav a{font-size:14px;line-height:1.4;padding:7px 14px;border:1px solid #d8dee4;border-radius:999px;text-decoration:none;color:#57606a;background:#fff;white-space:nowrap}
+.sitenav a.home{color:#fff;background:#1a1a1a;border-color:#1a1a1a;font-weight:600}
+.sitenav a.active{color:#0969da;border-color:#0969da;background:#ddf4ff;font-weight:600}
+.sitenav a:hover{color:#0969da;border-color:#0969da}
+.sitenav a.home:hover{color:#fff;opacity:.88}</style></head><body><div class="wrap"><nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/" class="active">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div><h1>每日总结 · 2026-12-24</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 + 免费资源报告（周四深挖⑤托管数据库 + ⑦自动化/MCP）</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-24" value="2026-12-24"></div></div></header>
+<div class="lede"><b>一句话定调：</b>NVIDIA/NOCA 单日 +2,957 居首；接单 AI 类同日新上跨境运营中台、销售 Agent、AI Wiki、MES 运维 Agent；机会新入库 Agent 评估与可观测运维订阅（opp-083，76 分主推），托管 MCP 的 PlugKit MRR 升至 24,500 美元（A 级）；模型 GLM-5.4 权重开放、AA 升 v5.1（Opus 5.6 以 65 分登顶）。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-24.html">GitHub 分析报告 2026-12-24 →</a></h3><ul>
+<li>日增：NVIDIA/NOCA +2,957（总星 11,197）、ui-ux-pro-max-skill +1,249（168,564）、reverse-api-engineer +851（8,642）、RuView +649、pi +526；Star 只算 D 级热度。</li>
+<li>mlflow/mlflow 新上榜仅 +14，但 v3.19.0（12-21）把生产 trace 转评估数据集与回归测试，正对今日新机会线。</li>
+<li>n8n +139（215,144）、vllm +55、alibaba/open-code-review +414；存量大仓低增回榜居多，无新事件的不跟进。</li>
+<li>收藏仓：260 个仓库 131 个有提交、68 个新版本（32 个仓库）；hermes-agent v1.1.0、litellm v1.116.0-rc.1、cc-switch v4.0.61、freellmapi v0.16.84。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-24.html">网站需求接单分析 2026-12-24 →</a></h3><ul>
+<li>客栈 30 张名片、83 个作品（昨日 87），轮换率约 66%；行业系统约 28 条居首，AI 类约 10 条且质量升级，小程序/App 约 16 条。</li>
+<li>同日新上：跨境电商 AI 运营中台（85 分）、B2B 智能销售 Agent（84 分）、AI Wiki 企业知识库（86 分）、MES/WMS 智能运维 Agent（82 分），均为 B 级需求证据、非成交收入。</li>
+<li>按月雇佣 6,525—43,500 元/月，主流档升至 21,750 元/月（7 张，昨日主流 10,875 元/月）；猪八戒热销小程序 ¥131—¥4,800，低价带 10/15 条。</li>
+<li>判断：信号从单点演示转向可订阅产品；一次性建站/低价模板无续费，只作获客入口。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-24.html">超级个人机会执行 2026-12-24 →</a></h3><ul>
+<li><span class="tag good">主推 76 分</span>Agent 评估与可观测运维订阅（opp-083，B 级品类报价）：实施 15,000–40,000 元 + 3,000–8,000 元/月待验证，先卖首月付费审计。</li>
+<li><span class="tag good">主推 86 分</span>托管型 MCP 连接器订阅（opp-078，A 级）：PlugKit MRR 12-22 的 23,116 美元升至 12-23 的 24,500 美元（约 480 订阅）；本线报价锚 19–49 美元/月待验证。</li>
+<li><span class="tag warn">观察 62 分</span>无摄像头 WiFi 感知部署（RuView 线，D 级）：精度与付费均未核实，无人愿付部署/运维费就冻结。</li>
+<li>台账 83 pending / 0 active / 1 done；本周（12/21–12/27）目标 3 次真实报价反馈、至少 1 个付费试点或 1,000 元/月以上订阅意向。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-24.html">大模型研究日报 2026-12-24 →</a></h3><ul>
+<li>GLM-5.4 权重 12-23 开放：754B、MXFP8 约 780GB、1M 上下文、自定义许可，API $1.40/$4.40 每百万 token；个人电脑跑不了。</li>
+<li>MiniCPM-o 5.5（35B-A3B 全双工，先 API、权重未放）；SenseNova Decision 4B 开源（Apache 2.0，8-bit 仅 6.2GB 显存，8GB 档可跑）。</li>
+<li>AA 镜像升 v5.1（12-23 版 43 个模型）：Opus 5.6（max）65 分登顶，Sonnet 5.6 59 分并列第 4，Kimi K3.2 Flash 43 分并列第 12；不可跨版本混比。</li>
+<li>HF 趋势前 5 不变，GLM-5.4 空降第 9、Glimmer 系扩到 6 席；下载数为近一月下载、不是累计值。SuperCLUE 无变化。</li>
+</ul></div>
+
+<h2 class="section">免费资源报告 · 核查 2026-12-24</h2>
+<p class="muted">先扩搜后看水位：今日核查 26 个候选，覆盖①编程 Agent、②国内 LLM API（到期）、⑤云主机/托管/数据库/存储、⑦自动化/后台任务/MCP 四类；其中 23 个不在昨日水位名单。昨日已报的 Activepieces、Inngest 不再作新发现。评分：额度 30 / 质量 25 / 持续 20 / 门槛 10 / 风险 10 / 匹配 5；70+ 主推、55–69 观察、55 以下淘汰。</p>
+<h3>A. 今日新发现 / 新核实</h3>
+<div class="grid">
+<div class="card"><h3>Neon Free · 86 分</h3><ul>
+<li>免费 $0/月｜100 个项目，每项目 100 CU-hours/月、1GB Postgres（全账户 20GB）、5GB 出口/项目，月重置。</li>
+<li>强项：真 Postgres + 分支 + pgvector，闲置 5 分钟缩到零、不因闲置暂停；适合一客户一库的连接器/微 SaaS 样品。</li>
+<li>限制：无绑卡、永久免费；超 CU-hours/出口当月暂停计算（不删数据、不扣费）。</li>
+<li><span class="tag good">值得用</span>托管数据库新主力候选，胜过 Supabase 的 2 项目 + 闲置 1 周暂停。官方：neon.com/pricing（12-23 更新）</li></ul></div>
+<div class="card"><h3>TiDB Cloud Starter · 84 分</h3><ul>
+<li>免费 $0｜MySQL 兼容：每组织 5 个实例，每实例 5GiB 行存 + 5GiB 列存 + 50M RU/月；PostgreSQL 兼容公测期 10 个实例、每实例 50GiB + 500M RU/月。</li>
+<li>强项：HTAP + 向量/全文检索，国内团队熟悉 MySQL 协议；超额拒连、不自动扣费。</li>
+<li>限制：无绑卡；单查询内存 256MiB、400 连接；PG 版是公测免费，规则可能变。</li>
+<li><span class="tag good">值得用</span>MySQL 侧与 Neon 并列。官方：docs.tidb.io/tidbcloud/select-cluster-tier</li></ul></div>
+<div class="card"><h3>Composio Hobby · 82 分</h3><ul>
+<li>免费 $0/月｜100,000 次工具调用/月、50,000 触发事件、3 名成员，无绑卡；其中 Composio 托管应用上限 20,000 次/月。</li>
+<li>强项：2,000+ 应用托管 OAuth + MCP 网关，正对托管 MCP 连接器线，可先拿它验证需求再自建。</li>
+<li>限制：客户 OAuth 令牌由 Composio 保管——只用于自有/演示账号，客户生产凭证不托管给第三方；超额按应用计费。</li>
+<li><span class="tag good">值得用</span>验证工具，不是客户交付底座。官方：composio.dev（Hobby 口径）</li></ul></div>
+<div class="card"><h3>Railway Free · 78 分</h3><ul>
+<li>免费 $0/月｜每月 $5 用量额度（12-04 由 $1 涨到 $5）、无绑卡、1 项目 3 服务、每服务 1 vCPU/0.5GB、0.5GB 卷。</li>
+<li>强项：一键 Postgres/Redis/MySQL/MongoDB，适合 webhook、机器人、样品 API；额度用完停服不扣费。</li>
+<li>限制：闲置 5–10 分钟睡眠、请求唤醒；常驻轮询会烧额度，不适合 24 小时 worker。</li>
+<li><span class="tag good">值得用</span>样品托管位。官方：railway.com/pricing、docs.railway.com/pricing/free-plan</li></ul></div>
+<div class="card"><h3>Backblaze B2 · 76 分</h3><ul>
+<li>免费｜前 10GB 永久免费，标准 API 调用免费，免费出口为平均存储量 3 倍；超额 $6.95/TB/月、出口 $0.01/GB。</li>
+<li>强项：S3 兼容备份/归档，超额单价低；与 R2（10GB、零出口费但需绑支付方式）互补。</li>
+<li>限制：按量付费、超额自动计费，须设预算告警；大陆直连速度未核实。</li>
+<li><span class="tag good">值得用</span>备份位。来源：官方定价页二手核查 2026-12-15/22，领取前以官网为准。</li></ul></div>
+<div class="card"><h3>Antigravity Remote Agents 免费开放 · 62 分</h3><ul>
+<li>免费（12-20 起对 Free/AI Plus 开放）｜云端 agent 跑 GitHub/Drive 项目，模型 Gemini Helium/Hydrogen；免费额度数值官方未公布（未核实）。</li>
+<li>限制：默认审批为 Always proceed (Turbo)，须先改 Request Review；Jules 12-31 关闭、迁移至此。</li>
+<li><span class="tag warn">观察</span>额度不透明不进主推，先拿非敏感仓库试。来源：官方文档二手核查 2026-12-21。</li></ul></div>
+</div>
+<p class="muted">其余核查与淘汰：Trigger.dev Free（$5 额度/月、20 并发，72 分观察，长任务备选）；Supabase（2 项目、闲置暂停，68 分）；Upstash Redis（250MB/50 万命令，66 分）与 QStash（1,000 消息/日，60 分）；Convex（100 万函数调用、0.5GB，65 分）；MongoDB Atlas M0（512MB，58 分）；Tigris（5GB 零出口，64 分）；Render（750 小时、15 分钟睡眠、免费 Postgres 30 天过期，62 分）；Make（1,000 credits/月、15 分钟间隔，63 分）；Hatchet（无卡 2,000 runs/日，满额 100 万/月需绑卡，61 分）；Arcade（2,000 次/月太小，52 分淘汰）；Pipedream Free 仅开发、生产 $99/月起（淘汰）；Koyeb 免费已关/需绑卡 $29 预授权（淘汰）；Aiven 免费 MySQL 已于 12-21 删除、PlanetScale 无免费层、Smithery 托管已于 10-31 关闭只剩目录（均为过期帖陷阱，淘汰）；Zapier MCP 免费 100 tasks/月（淘汰）；Windmill 自托管免费但与现有 n8n 重叠（观察）。</p>
+<h3>B. 到期 / 变化预警（7 天内）</h3>
+<div class="card"><ul>
+<li><b>12-31 23:59 截止（剩 7 天）：</b>七牛 Conatus 每日 1 亿 Token 活动结束、剩余额度不折算；腾讯 TokenHub 新人包本期领取截止（每模型 100 万 Token、领后 1 年有效，没领的先领）；WorkBuddy Hy4 flash 每日免费结束、恢复积分计费。</li>
+<li><b>12-31：</b>Google Jules 关闭（迁 Antigravity Remote Agents）；JetBrains Junie Lite 免费优惠只保证至 12-31（昨日口径）。</li>
+<li><b>已变化：</b>智谱 GLM-5.3-Flash 五折已于今日 12-24 结束；Railway Free 额度 $1→$5/月（12-04）；Aiven 免费 MySQL 12-21 已删除，别再按旧帖规划。</li>
+<li>到期后替代：API 主力回智谱 GLM-4.7-Flash 免费 API + 魔搭/AMD Token Factory（昨日已报）；编程回 OpenCode/Trae CN/CodeBuddy 组合。</li>
+</ul></div>
+<h3>C. 当前最佳组合</h3>
+<div class="card"><ul>
+<li><b>编程主力：</b>组合未变（昨日已报，不复述）；Antigravity Remote 额度未公布，没挤掉现任。</li>
+<li><b>API 主力：</b>组合未变；12-31 前限时薅满七牛 Conatus + TokenHub 领取，之后切免费 Flash 层。</li>
+<li><b>搜索数据：</b>组合未变（昨日 Exa/Tavily/Firecrawl 已报）。</li>
+<li><b>托管数据库（今日更新）：</b>Neon（Postgres）+ TiDB Starter（MySQL）+ Railway Free（样品服务）+ Backblaze B2（备份）；Supabase/Render 因暂停与过期规则落选。</li>
+<li><b>自动化/MCP（今日更新）：</b>自托管 n8n 为底座，Composio 只作需求验证，Activepieces/Inngest 为昨日已报备选；Trigger.dev 长任务观察。</li>
+</ul></div>
+
+<h2 class="section">今日行动（最多 3 条）</h2>
+<div class="card"><ul>
+<li>用自有 agent 流程在 MLflow 3.19.0 跑通失败 trace→评估数据集→回归测试，出 1 页脱敏样例（约 2 小时）。</li>
+<li>带样例访谈 3 家已上线 n8n/Dify/agent 的团队，报价实施 15,000–40,000 元 + 3,000–8,000 元/月，问是否愿付首月审计定金。</li>
+<li>12-31 前：领取 TokenHub 新人包（未领的话）、把重任务排进七牛 Conatus 与 WorkBuddy Hy4 flash 免费额度用满。</li>
+</ul></div>
+<p class="muted">数据来源：2026-12-24 四份日报原文与免费资源官方定价/文档核查（核查日期 2026-12-24）；未核实处已标注，以官网/客户端为准。涉及注册、绑卡、领取由用户本人操作。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
