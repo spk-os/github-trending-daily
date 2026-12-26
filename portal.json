@@ -30,7 +30,7 @@
  "opportunities": {
   "title": "机会执行",
   "desc": "机会池状态、证据分级与每日行动",
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "path": "opportunities/",
   "cadence": "每天"
  },
