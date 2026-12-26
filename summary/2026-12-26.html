@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>每日总结 · 2026-12-26</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--good:#1a7f37;--warn:#9a6700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.tag.good{color:var(--good);border-color:var(--good)}
+.tag.warn{color:var(--warn);border-color:var(--warn)}
+.muted{color:var(--muted);font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.grid .card{margin-bottom:0}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style><style id="portal-nav-style">.sitenav{display:flex;gap:8px;margin:0 0 24px;flex-wrap:wrap;align-items:center}
+.sitenav a{font-size:14px;line-height:1.4;padding:7px 14px;border:1px solid #d8dee4;border-radius:999px;text-decoration:none;color:#57606a;background:#fff;white-space:nowrap}
+.sitenav a.home{color:#fff;background:#1a1a1a;border-color:#1a1a1a;font-weight:600}
+.sitenav a.active{color:#0969da;border-color:#0969da;background:#ddf4ff;font-weight:600}
+.sitenav a:hover{color:#0969da;border-color:#0969da}
+.sitenav a.home:hover{color:#fff;opacity:.88}</style></head><body><div class="wrap"><nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/" class="active">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div><h1>每日总结 · 2026-12-26</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 + 免费资源报告（周六深挖：性价比付费与海外活动）</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-26" value="2026-12-26"></div></div></header>
+<div class="lede"><b>一句话定调：</b>多 Agent 控制平面双爆（dsh-Go +2,375、t3code +1,281），网站转 MCP 连接器再上榜；接单 AI 客服/RAG 四连上、约 18 条；机会今日无新入库、主推代码审查治理订阅（76 分）；模型蚂蚁 Ling-3.3-flash 开放权重、Kimi K3.2 Flash 上架 OpenRouter 可自助调用。免费资源今日新核 Sybil 全模型限免至 1-1、百炼/千帆新人包、Vercel $10 假期包。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-26.html">GitHub 分析报告 2026-12-26 →</a></h3><ul>
+<li>日增：dsh-Go +2,375（77,690）居首，ui-ux-pro-max-skill +1,962、reverse-api-engineer +1,504、t3code +1,281、Horizon +950；日榜 15 个、7 个新上榜，Star 只算 D 级热度。</li>
+<li>控制平面成主线：dsh-Go（手机/SSH 遥控多内核）与 t3code（桌面/Web/手机统一管线程审批，v0.1.18 今日发布）正面竞争；订阅只供本人自用，不能做团队代管转售。</li>
+<li>网站转连接器再验证：reverse-api-engineer v0.19.0 新增每站自动生成 CLI 与 MCP server，周增 +4,978；瓶颈在凭证安全与接口变更维护，正是维护订阅续费理由。</li>
+<li>治理四件套同日：open-code-review +469（v1.15.2）、monty +294、litellm +271、mlflow +69；审查/隔离/网关/评测可打包卖。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-26.html">网站需求接单分析 2026-12-26 →</a></h3><ul>
+<li>客栈 30 张名片、85 个作品（昨日 81），轮换率约 66%；行业系统约 28 条居首，AI 类约 18 条，小程序/App 约 16 条，官网约 3 条。</li>
+<li>AI 客服/RAG 同日四条（智能客服助手、企业知识库、AI 智能客服与知识库、企业级 RAG），另 DocPilot 文档结构化、FinTrace 财报抽取新上；信号转向可查单、建工单的业务闭环。</li>
+<li>主推验证（B 级需求、非成交）：智能客服 RAG 86 分、多平台订单/库存同步 85 分、DocPilot 83 分、FinTrace 82 分、跨境 ERP 78 分。</li>
+<li>价格锚：月雇佣 6,525—43,500 元/月，主流 21,750/17,400/10,875 元各 6 张；猪八戒小程序 ¥108—¥17,500，¥999 以下低价带 9/15 条，无续费不做。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-26.html">机会执行简报 2026-12-26 →</a></h3><ul>
+<li>今日无新入库（台账 pending 84 / active 0 / done 1）；三条日报信号均为已有机会，不重复入库，热度不算收入。</li>
+<li>主推模式1变体：AI 代码审查与沙箱治理订阅 76 分（B 级公开报价：CodeRabbit $1–3/次、Greptile $1/credit、Qoder CN 企业版 149–199 元/席位/月）；报价锚私有审查+规则定制+月度复扫 3,000–8,000 元/月待验证。</li>
+<li>连接器两条继续：遗留系统 API/MCP（opp-085，84 分）访谈问 300–1,000 元/月；网站转 MCP（opp-081，78 分）报价首个 8,000–20,000 元 + 维护 2,000–5,000 元/月待验证。</li>
+<li>观察：垂直行业 AI 情报简报 62 分（D 级，Horizon 热度不算收入），500–2,000 元/月待验证，无付费不占主行动。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-26.html">模型研究日报 2026-12-26 →</a></h3><ul>
+<li>蚂蚁 Ling-3.3-flash 12-25 开放权重：560B 总量/25B 激活、1M 上下文、MIT 无营收上限；FP8 权重 566.7GB 需 8 卡级，个人走直连 API 2.20/8.80 元每百万 token、缓存读 0.22 元。</li>
+<li>Kimi K3.2 Flash 12-25 上架 OpenRouter 自助调用：$0.30/$1.20、缓存读 $0.006；Kimi 官方 API 平台仍未自助开放、权重未出。</li>
+<li>AA 无变化（12-23 版 v5.1、43 模型，榜首 Opus 5.6 65 分）；更正昨日口径：GLM-5.4 已在 AA 榜内 37 分第 18。SuperCLUE 无变化。</li>
+<li>HF 趋势：Glimmer 本体登顶第 1，Ling-3.3-flash 空降第 20；下载数为近一月下载、不是累计值。日本 NII LLM-jp 4.2 8B 发布（Apache 2.0，研究定位）。</li>
+</ul></div>
+
+<h2 class="section">免费资源报告 · 核查 2026-12-26</h2>
+<p class="muted">今日扩搜核查 16 个候选，覆盖编程 Agent、国内 LLM API、海外 LLM API/网关、云托管、性价比付费 5 类，其中 12 个不在存量池；中英文各 4 组搜索。聚合站只作线索，下方主推均回官方/厂商页核实，未核实不进主推。</p>
+<h3>A. 今日新发现 / 新核实</h3>
+<div class="card"><ul>
+<li><b>Sybil 全开放模型限免</b>｜免费（无卡）｜网页+OpenAI 兼容 API 全模型免费至 2027-01-01 09:00 PT，动态限速、无固定额度公布｜DeepSeek V4.1 Flash 1214、GLM 5.3 Flash、MiniMax M3.1 Flash、Qwen3.8 等 108+ 模型，256K 上下文｜限制：到期后无免费档（Starter $20/月起），免费请求可能被留存，勿喂私密/客户代码｜<b>82 分，值得用（限时薅满）</b>｜来源 sybil.com 计费文档（2026-12-26 核实）。</li>
+<li><b>阿里云百炼新人包</b>｜免费（实名）｜每模型 100 万 token、70+ 模型合计超 7,000 万，90 天有效，仅华北2（北京）｜Qwen 全系 + DeepSeek/Kimi/GLM/MiniMax，编程与长上下文主力齐全｜限制：地域选错不扣免费额度反收按量费；只抵实时推理｜<b>84 分，值得领</b>｜来源阿里云开发者社区/百炼价格页（2026-12-26 核实）。</li>
+<li><b>微信小程序成长计划二期</b>｜免费｜10 亿 Token + 10 万张生图，报名至 2026-12-31、领后 6 个月有效｜hy4/hy4-flash/DeepSeek-V4.1-Flash，小程序内 AI 功能｜限制：12-24 起来源治理，只能小程序基础库/云函数/控制台调用，不是通用 API Key，反代会被堵｜<b>80 分，有小程序值得领；只想要 API 不推荐</b>｜来源腾讯云 CloudBase 官方文档。</li>
+<li><b>百度千帆新人包</b>｜免费（实名）｜17 个模型各 100 万 token、合计 1,700 万，3 个月有效｜ERNIE 4.5、DeepSeek-R1/V3、Qwen3-235B、Kimi-K2、Qwen3-Coder-480B｜限制：各模型额度独立不合并、只抵在线推理不抵批量；模型偏旧一代｜<b>78 分，值得领（多模型对比/原型）</b>｜来源千帆官方文档（2026-11-11 更新，12-26 复核）。</li>
+<li><b>Vercel Holiday Bundle（性价比付费）</b>｜首月 $10、次月起自动续 $25/月（Pro $20+Token Pass $5），取消需手动｜含最高 $100 Token Pass 模型额度 + $20 Pro 基础设施额度 + 1 年免费域名，活动至 2027-01-03 23:59 PST｜GLM 5.3/DeepSeek V4.1 Flash/Kimi 等精选开放模型，零数据留存，可接 OpenCode/Claude Code｜限制：仅对 Pro 与 Token Pass 双新团队、每人一次；5 小时窗口上限 20% 月额度；忘取消每月 $25｜<b>76 分，值得用（记得取消）</b>｜来源 vercel.com 官方公告。</li>
+<li><b>Devin × ChatGPT 假期活动</b>｜$0、无卡，但须有付费 ChatGPT（Go/Plus/Pro/Business）｜$200 Devin Cloud 额度、兑换后 30 天有效，2027-01-03 前兑换｜云端编码 Agent + Devin Bots，模型费走自己 ChatGPT 套餐｜限制：无付费 ChatGPT 不能领；须连 GitHub；每日名额可能领完｜<b>74 分，有 ChatGPT 付费值得领</b>｜来源 Devin 官方定价页/Cognition 公告。</li>
+<li><b>Qoder CN 年末活动</b>｜新用户 2 周 Pro 试用+300 Credits；首购 Pro 19.9 元起（常规 59 元/月）首月额度翻倍至 4,000，夜间 22:00–08:00 调用 4 折，至 2026-12-30｜国内编程 Agent、中文友好｜限制：试用限新注册；自动续费以控制台为准，下单前核实时价｜<b>72 分，值得试</b>｜来源阿里云开发者社区活动页。</li>
+</ul></div>
+<h3>B. 到期 / 变化预警（7 天内）</h3>
+<div class="card"><ul>
+<li><b>今日到期：</b>WorkBuddy 国际版 Kimi K3.2 Flash 免费至 12-26（国内版不参加）。</li>
+<li><b>12-30：</b>Qoder CN 年末活动结束。 <b>12-31 集中收口：</b>七牛 Conatus 每日 1 亿、SCNet 新人包、腾讯 TokenHub 每模型 100 万领取、微信小程序 10 亿报名、JetBrains Junie Lite 免费保证期、华为云码道 300 积分领取。</li>
+<li><b>2027-01-01：</b>Sybil 全模型免费结束、转付费无免费档。 <b>01-03：</b>Devin 兑换截止、Vercel Holiday Bundle 截止（PST）。</li>
+<li>淘汰记录：Kiro 10,000 bonus credits（须付费升级且官方条款排除中国/香港，40 分）；Cerebras $5 试用（须绑付款方式、30 天过期，45 分）；AI21 $10/7 天、百川 ¥80、华为码道 300 积分（一次性小额度，&lt;55 分）；ZenMux 充返活动官方页未核实到条款原文，不进主推（观察）。</li>
+</ul></div>
+<h3>C. 当前最佳组合</h3>
+<div class="card"><ul>
+<li><b>编程主力：</b>组合未变（存量已报）；Sybil 限免作 1-1 前的批量/试错位，Qoder CN 试用只作国内对照，没挤掉现任。</li>
+<li><b>API 主力：</b>12-31 前限时薅满七牛 + Sybil；新领百炼 7,000 万（90 天）作 1 月后主力池，千帆 1,700 万作多模型对比，之后回智谱免费层+硅基 0 元包。</li>
+<li><b>搜索数据 / 托管数据库：</b>组合未变；Vercel $10 包只在有前端项目要部署时顺手拿，不为额度单独开。</li>
+<li><b>限时薅满顺序：</b>今天先用 WorkBuddy Kimi 限免 → 12-31 前领微信小程序/TokenHub/SCNet → Sybil 重任务排到 1-1 前 → 有 ChatGPT 付费再兑 Devin（挑有项目的 30 天窗口）。</li>
+</ul></div>
+
+<h2 class="section">今日行动（最多 3 条）</h2>
+<div class="card"><ul>
+<li>用 open-code-review 跑 1 个自有/开源仓库出审查样例报告，标注误报率与规则定制点（约 2 小时），为 76 分主推线备报价演示。</li>
+<li>带样例访谈 3 家中小研发团队，报价 3,000–8,000 元/月问首月定金；并访谈 3 家遗留系统使用者问连接器 300–1,000 元/月，记录拒绝理由。</li>
+<li>12-31 前领取清单（本人操作）：微信小程序成长计划、TokenHub、SCNet、百炼新人包；Sybil 限免重任务排进 1-1 前，勿喂客户代码。</li>
+</ul></div>
+<p class="muted">数据来源：2026-12-26 四份日报原文与免费资源官方定价/文档核查（核查日期 2026-12-26）；未核实处已标注，以官网/客户端为准。涉及注册、实名、绑卡、领取由用户本人操作。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
