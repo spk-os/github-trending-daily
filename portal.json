@@ -23,7 +23,7 @@
  "orders": {
   "title": "接单分析",
   "desc": "外包需求、价格区间与接单切入点",
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "path": "orders/",
   "cadence": "每天"
  },
