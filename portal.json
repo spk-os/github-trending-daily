@@ -9,7 +9,7 @@
  "weekly": {
   "title": "一周总结",
   "desc": "一周趋势、变化、证据、待决策与下周行动",
-  "latest": "2026-12-20",
+  "latest": "2026-12-27",
   "path": "summary/weekly.html",
   "cadence": "每周日"
  },
