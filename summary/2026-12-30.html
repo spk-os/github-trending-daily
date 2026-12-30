@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>每日总结 · 2026-12-30</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--good:#1a7f37;--warn:#9a6700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin-bottom:16px}
+.card h3{margin:0 0 10px;font-size:18px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card ul{margin:0;padding-left:20px}
+.card li{margin-bottom:8px}
+.card li:last-child{margin-bottom:0}
+.lede{font-size:17px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:8px}
+.tag{display:inline-block;font-size:12.5px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-right:8px;white-space:nowrap}
+.tag.good{color:var(--good);border-color:var(--good)}
+.tag.warn{color:var(--warn);border-color:var(--warn)}
+.muted{color:var(--muted);font-size:13.5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.grid .card{margin-bottom:0}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style><style id="portal-nav-style">.sitenav{display:flex;gap:8px;margin:0 0 24px;flex-wrap:wrap;align-items:center}
+.sitenav a{font-size:14px;line-height:1.4;padding:7px 14px;border:1px solid #d8dee4;border-radius:999px;text-decoration:none;color:#57606a;background:#fff;white-space:nowrap}
+.sitenav a.home{color:#fff;background:#1a1a1a;border-color:#1a1a1a;font-weight:600}
+.sitenav a.active{color:#0969da;border-color:#0969da;background:#ddf4ff;font-weight:600}
+.sitenav a:hover{color:#0969da;border-color:#0969da}
+.sitenav a.home:hover{color:#fff;opacity:.88}</style></head><body><div class="wrap"><nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/" class="active">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div><h1>每日总结 · 2026-12-30</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 + 免费资源报告（周三深挖海外 LLM API 与搜索/抓取 API）</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-30" value="2026-12-30"></div></div></header>
+<div class="lede"><b>一句话定调：</b>Agent 接外部世界与安全成今日双主线——GitHub 红队 Agent Decepticon +2,508 登顶、agent-wechat/Agent-Reach/Horizon 三条连接器线同日高增，接单与机会同步押企业智能体实施+运维（76 分）与托管 MCP 连接器（86 分，A 级支付证据）；模型 MiniCPM-o 5.5 放权重且可商用。免费资源新核 TinyFish 搜索/抓取大额度与 Bright Data 每月 5,000 credits，12-31 集中收口只剩 1 天。</div>
+
+<h2 class="section">GitHub · 趋势与收藏仓</h2>
+<div class="card"><h3><a href="../github/2026-12-30.html">GitHub 分析报告 2026-12-30 →</a></h3><ul>
+<li>日榜 11 个、新上榜 6 个：Decepticon +2,508 居首（周增 +7,201）、agent-sprite-forge +2,086、agent-wechat +1,877、Agent-Reach +1,676、Horizon +1,197。Star 只算 D 级热度。</li>
+<li>Skills 巨头回榜：mattpocock/skills +1,134（总 360,835）、impeccable +561，周榜 ui-ux-pro-max-skill 周增 +8,920 居首。</li>
+<li>老牌底座回潮：ragflow +280、hermes-agent +390 靠新版回榜；内容生产代码化（sprite-forge/raea）同日走强。</li>
+<li>机会映射：数据源→Agent 连接器维护订阅 81 分主推；agent-wechat 封号风险高，只自用实验不做客户底座。</li>
+</ul></div>
+
+<h2 class="section">接单 · 网站需求扫描</h2>
+<div class="card"><h3><a href="../orders/2026-12-30.html">网站需求接单分析 2026-12-30 →</a></h3><ul>
+<li>客栈 85 个作品（留守 37/新上 45/下榜 49，轮换约 53%），兼职程序员 1,292,919（+458）；月雇佣主流 10,875 元、17,400 元、21,750 元。</li>
+<li>新信号：企业级智能体平台（RAG+工具+沙箱）与聊天副驾驶、跨境电商 AI 运营中台、B2B 智能销售 Agent、出海印尼平台、云端称重 SaaS。</li>
+<li>主推四条（B 级公开报价、非成交）：企业智能体实施+运维 76 分、跨境 AI 运营层 74 分、B2B 销售 Agent 72 分（限外贸合规）、Chat Copilot 71 分。</li>
+<li>猪八戒小程序 ¥108—¥17,500，¥999 以下 9/15 条；纯建站无续费不做，须绑询盘承接与内容月费。</li>
+</ul></div>
+
+<h2 class="section">机会 · 今日行动</h2>
+<div class="card"><h3><a href="../opportunities/2026-12-30.html">机会执行简报 2026-12-30 →</a></h3><ul>
+<li>台账 pending 88 / active 0 / done 1；今日优先验证行业情报雷达订阅（73 分主推，B 级）与托管 MCP 连接器订阅（86 分主推，A 级）。</li>
+<li>A 级证据：PlugKit MRR 23,116 美元、454 订阅；Conductor MRR 54,598 美元、389 订阅（收入非利润）。Horizon/Agent-Reach 热度仅 D 级。</li>
+<li>新增 opp-089 2D 游戏素材流水线 62 分观察：适合微课程试用与获客，低价素材铺量硬降权，须有人付费才升级。</li>
+<li>本周目标：3 次真实报价反馈，至少 1 个付费试点或 1,500 元/月以上订阅意向；无付费信号按止损线降级。</li>
+</ul></div>
+
+<h2 class="section">模型 · 新发布与榜单</h2>
+<div class="card"><h3><a href="../models/2026-12-30.html">模型研究日报 2026-12-30 →</a></h3><ul>
+<li>MiniCPM-o 5.5 12-29 放权重：35B-A3B 全双工音视频，Apache 2.0 可商用，GGUF Q4_K_M 全套约 24.6GB，HF 趋势新入第 16。</li>
+<li>智平方 AlphaBrain 2.0 放 preview 权重（Apache 2.0，无训练/推理脚本）；Google 12 月回顾无新权重、无新价格。</li>
+<li>AA（12-23 版 43 模型，榜首 Opus 5.6 65 分）、SuperCLUE、MTEB 三榜全部无变化；HF 趋势 TinyASR 登顶第 1。</li>
+<li>下载数为近一月下载、不是累计值；MiniCPM-o 厂商自报成绩无独立复现，商用前先实测。</li>
+</ul></div>
+
+<h2 class="section">免费资源报告 · 核查 2026-12-30</h2>
+<p class="muted">周三深挖③海外 LLM API、④搜索/抓取/浏览器/数据 API，兼查新发布与 7 天内到期：今日先扩搜核查 16 个候选，覆盖海外 LLM API、搜索/抓取、国内 LLM API、多模态 4 类，其中 7 个不在存量池；中英文各至少 2 组搜索。聚合站只作线索，主推均回官方定价/文档核实，未核实不进主推。</p>
+<h3>A. 今日新发现 / 新核实</h3>
+<div class="card"><ul>
+<li><b>TinyFish Hobby（TinySearch+TinyFetch）</b>｜免费、无卡｜TinySearch 500 次/小时（30 次/分）、TinyFetch 1,000 URL/日（150 URL/分），每日 00:00 UTC 重置，超限拒绝不扣费；新账号另赠 $8 Wallet｜搜索+抓取同一 Key，Fetch 返回 Markdown/HTML/JSON，适合日报/情报雷达数据源层｜限制：Builder 模式每请求计费且暂停免费额度，勿误开；Agent/Browser 按量付费｜<b>85 分，值得用</b>｜来源 tinyfish.ai/pricing（官方定价页，今日核实）。</li>
+<li><b>Bright Data 免费档</b>｜免费、SERP/Fetch 无卡口径｜每月 5,000 credits 共享池（1 credit=1 次 SERP/Unlocker/Fetch 请求或 1 条 Scraper 记录），每月 1 日重置不结转｜难抓页面与 Google/Bing 结构化结果，适合竞品/招投标情报补强｜限制：Web Unlocker/代理需企业邮箱+支付方式验证（官方文档明示）；超额从预付余额扣费，先设上限｜<b>78 分，值得用</b>｜来源 Bright Data 官方免费档文档（今日核实）。</li>
+<li><b>Context.dev Free</b>｜免费、无卡｜官方博客 12-25 写 Free 为 1,000 credits 一次性、付费按量档每月另赠 1,000；定价页口径曾为 1,000/月，两口径冲突以控制台为准｜搜索/抓取/结构化抽取一体，1 credit 约 1 页｜限制：口径冲突未核清，不进主推；2 并发｜<b>64 分，观察</b>｜来源 context.dev 官方博客（今日核实，口径冲突已标）。</li>
+<li><b>Scrapfly Free</b>｜免费、无卡｜1,000 credits/月，5 并发，不结转，超限硬停｜抓取/截图/抽取/云浏览器共用额度池｜限制：JS 渲染 6 credits、住宅代理 25 credits，真实难抓页只能跑约 40—160 页，额度虚高｜<b>66 分，观察</b>｜来源 scrapfly.io 定价口径（今日核查）。</li>
+<li><b>Serper 免费查询</b>｜免费、无卡｜注册送 2,500 次 Google 查询，一次性不回填｜Google 搜索/图片/新闻/地图 JSON，适合一次性调研批量跑｜限制：用完后最低充值 $50/5 万次、credits 6 个月过期；非官方 Google API｜<b>62 分，观察</b>｜来源 serper.dev 首页口径（今日核查）。</li>
+<li>观察（未进主推）：<b>SambaNova Cloud</b> 每模型 20 次/日、200K token/日，量太小且全 Preview（58 分）；<b>Kilo Gateway</b> 免费模型轮换、限额口径冲突且免费模型可能用于训练，客户代码勿喂（62 分）。</li>
+</ul></div>
+<h3>B. 到期 / 变化预警（7 天内）</h3>
+<div class="card"><ul>
+<li><b>12-31 明日集中收口：</b>七牛 Conatus 每日 1 亿停服不转付费、腾讯 TokenHub 每模型 100 万领取截止（已领 1 年有效）、移动云 MoMA 2,500 万领取截止、国家超算网 MaaS 新客 1,000 万、华为码道、微信小程序成长计划、魔搭 AMD GPU、Junie Lite 保证期、Fish s3-pro-free、WorkBuddy Hy4 flash 免费期、Kimi K2 下线、Google Jules 关停。</li>
+<li><b>2027-01-01：</b>硅基流动 12-09 前创建的旧 Key 停用（须换新 Key）；Gemini 3.8 Flash 涨至 $1.50/$7.50 每百万 token；Sybil 限免 1-2 01:00（北京时间）结束。</li>
+<li><b>规则变化：</b>Linkup 昨日因资格未核实记 60 分观察，今日官方文档确认专业邮箱注册 $20、每月回填至 $20（约 4,000 次标准搜索），上调至 72 分值得试；个人邮箱资格仍未核实。</li>
+<li>淘汰/降权记录：Vaaya 每日 20 万 token 但官方明示免费模型不在中国大陆提供（35 分，已在池）；CLōD/商汤/MoMA 为昨日/前日已报项，今日无变化不重复主推。</li>
+</ul></div>
+<h3>C. 当前最佳组合</h3>
+<div class="card"><ul>
+<li><b>编程主力：</b>组合未变；SambaNova 量太小、Kilo 有训练风险，均未挤掉现任。</li>
+<li><b>API 主力：</b>12-31 前限时薅满七牛+Sybil；1 月起百炼新人包+已领 TokenHub/千帆额度接棒，CLōD 补每日图/视频。</li>
+<li><b>搜索数据：</b>新增 TinyFish 作搜索/抓取主力候选（500 次/小时+1,000 URL/日），Bright Data 补难抓页，Keenable/Exa 作备份；Linkup 有专业邮箱再启用。</li>
+<li><b>托管数据库：</b>组合未变，EdgeOne Makers 作轻量部署位。</li>
+<li><b>限时薅满顺序：</b>今天领 TokenHub/MoMA/超算 MaaS/微信小程序/魔搭 GPU → Fish 配音与 Sybil 重任务排到截止前 → 1-1 前换硅基流动旧 Key。</li>
+</ul></div>
+
+<h2 class="section">今日行动（最多 3 条）</h2>
+<div class="card"><ul>
+<li>选 1 个行业用 Horizon/Agent-Reach 类连接器跑 1 期情报样刊（每条带来源、3 分钟读完），带样刊访谈 3 家，报价 1,500—4,000 元/月待验证。</li>
+<li>列 10 个无现代 API 的本地/桌面业务系统，挑 1 个做只读 API+MCP 样例清单，访谈 2 家验证 300—1,000 元/月/连接器报价。</li>
+<li>12-31 前领取清单（本人操作）：TokenHub、移动云 MoMA、国家超算 MaaS、微信小程序成长计划、魔搭 AMD GPU；注册 TinyFish 长期免费位，检查硅基流动旧 Key 并换新。</li>
+</ul></div>
+<p class="muted">数据来源：2026-12-30 四份日报原文与免费资源官方定价/文档核查（核查日期 2026-12-30）；未核实处已标注，以官网/控制台为准。涉及注册、实名、绑卡、领取由用户本人操作。</p>
+</div><script>
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30"];
+document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
+</script></body></html>
