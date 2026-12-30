@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>网站需求接单分析 · 2026-12-30</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.dtable{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:14.5px;overflow:hidden}
+.dtable th,.dtable td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.dtable thead th{background:#f6f8fa;font-size:13px;color:var(--muted)}
+.dtable tbody tr:last-child td{border-bottom:none}
+.compact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:14.5px;color:#333;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.card h3{margin:0 0 8px;font-size:16.5px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card .row{font-size:14px;margin:6px 0;color:#333}
+.card .row b{color:#111}
+.card .tag{font-size:12px;background:#f1f4f9;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-right:6px;color:#555;white-space:nowrap}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 26px;margin-bottom:14px}
+.entry h3{margin:0 0 8px;font-size:16.5px}
+.entry p{margin:6px 0;font-size:14.5px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/" class="active">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div>
+<h1>网站需求接单分析报告</h1>
+<div class="meta">2026-12-30 · 网站类外包需求扫描、价格区间与接单切入点</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-13" max="2026-12-30" value="2026-12-30"></div>
+</div></header>
+
+<h2 class="section">一、今日需求速览</h2>
+<div class="compact">今日速览：程序员客栈分类页 85 个作品条目（昨日 86），留守 37、新上 45、下榜 49，轮换约 53%；兼职程序员 1,292,919 位（+458）。新信号集中在五处：企业级智能体平台（RAG+工具+沙箱）与聊天副驾驶、跨境电商 AI 运营中台、B2B 智能销售 Agent、出海印尼综合服务平台、云端称重监控 SaaS。按月雇佣 6,525—43,500 元/月，主流 10,875 元（8 张）、17,400 元（6 张）、21,750 元（5 张）。猪八戒热销小程序在架价 ¥108—¥17,500（15 条，¥999 以下 9 条，与昨日同带）。今日最值得验证的已跑通模式：企业智能体实施+运维订阅与跨境 AI 运营层订阅，均为 B 级公开报价证据、非成交收入。</div><h2 class="section">二、需求分类与价格</h2>
+<table class="dtable"><thead><tr><th>类别</th><th>需求量</th><th>预算区间</th><th>主流技术栈</th><th>备注</th></tr></thead>
+<tbody><tr><td><b>企业智能体 / 知识库 / 客服副驾驶</b></td><td>客栈今日可见约 8 条（智能体平台、Chat Copilot、AI 知识库、AI Wiki、RAG 向量存储、合同改写等）</td><td>Dify Cloud $59—159/工作区/月，社区版免费自托管；客服 Copilot $29/坐席/月、按解决 $0.50—2.00/次</td><td>Dify/RAG、工具调用、沙箱、权限审计、Docker 私有化</td><td>模式：企业 AI 平台实施+长期运维＞Agent 连接器；证据 B 级。平台便宜，钱在实施、治理与月运维；注意 Dify 社区版禁多租户转售。</td></tr><tr><td><b>B2B 销售 Agent / 获客自动化</b></td><td>客栈今日可见约 7 条（B2B 智能销售 Agent、电商数据采集×2、网站自动化脚本、爬虫×3）</td><td>AI SDR 入门 $250—600/月，1,000 活跃联系人约 $500/月，按线索 $1.50/人（海外公开价）</td><td>线索富集、邮件/领英触达、回复分类、CRM 回写、送达率治理</td><td>模式：AI 获客/GEO retainer；证据 B 级（海外）。只做外贸 B2B 合规触达，国内群发有合规与封号风险。</td></tr><tr><td><b>跨境电商 / 出海服务</b></td><td>客栈今日可见约 5 条（跨境 AI 运营中台、出海印尼平台、跨境资料本地化原型、电商采集等）</td><td>跨境 ERP 店小秘 2,016—19,800 元/年、领星约 1—2 万元/年；印尼 PT PMA 注册约 $1,000—2,500 一次性</td><td>多平台 API、AI listing/本地化、广告与利润自动化、合规资料</td><td>模式：单行业产品化自动化订阅；证据 B 级。ERP 本身低价，不重做；卖 ERP 之上的 AI 运营层。</td></tr><tr><td><b>制造 MES / WMS / 称重巡检</b></td><td>客栈今日新上约 10 条（方便面 MES、配方磅秤×2、WMS、进销存×2、云端称重、设备巡检、IoT 平台）</td><td>MES SaaS 1.5—8 万元/年、私有化 12—40 万元起；WMS 轻量数千—2 万元/年、专业 3—15 万元/年</td><td>工单报工、扫码追溯、称重/设备联网、ERP 接口、看板</td><td>模式：单行业产品化自动化订阅；证据 B/C 级。整套 MES 重交付，切称重防错/巡检/追溯单点订阅。</td></tr><tr><td><b>政务 / 医院 / 行业系统</b></td><td>客栈今日可见约 12 条（医院资产/考核、工资条、售后、智慧建管、旧系统迁移、数据库国产化等）</td><td>年维保常见为许可费 10%—20%；迁移类单库 8—20 万元（昨日抽样，服务商口径）</td><td>Java/Python、国产数据库、增量同步、数据校验</td><td>模式：企业 AI 平台实施+长期运维；证据 B/C 级。项目制为主，须绑校验与运维年费才有持续收入。</td></tr><tr><td><b>官网 / 小程序 / 私域</b></td><td>客栈今日可见约 10 条（钢材门户、品牌站点官网、企业官网 CMS、私域 SaaS、物业/直客小程序等）</td><td>深圳官网入门 3,000—5,000 元、标准 8,000—15,000 元、专业 20,000—50,000 元+；猪八戒小程序 ¥108—¥17,500</td><td>WordPress/Next.js、多语言 SEO、Uni-app、企业微信</td><td>模式：AI 获客/GEO（仅入口）；证据 B 级。纯建站无续费，须绑询盘承接与内容月费。</td></tr></tbody></table><h2 class="section">三、值得跟进的需求</h2><div class="grid"><div class="card"><h3><a href="https://www.proginn.com/w/1600980">企业级智能体平台（RAG + 工具 + 沙箱）</a></h3>
+<div class="row"><span class="tag">Dify Cloud $59—159/工作区/月；社区版免费，Enterprise 询价（公开价）</span><span class="tag">程序员客栈今日新上 + 搜索抽样</span></div>
+<div class="row"><b>技术要求：</b>RAG、工具调用、沙箱执行、SSO/审计、Docker/K8s 私有化</div>
+<div class="row"><b>匹配度：</b>模式：企业 AI 平台实施+长期运维，B 级。中型企业 IT/业务部门付钱，续费点在新场景接入、权限治理与模型成本优化；风险是平台免费自托管压价，且社区版禁多租户转售，须一客一部署。长期收入评分 76 分（持续收入 23/规模化 18/增长性 16/客单毛利 11/匹配护城河 8），结论：主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1597214">跨境电商 AI 运营中台</a></h3>
+<div class="row"><span class="tag">对标 ERP 店小秘 2,016—19,800 元/年、领星约 1—2 万元/年；AI 层月费待验证</span><span class="tag">程序员客栈今日新上 + 搜索抽样</span></div>
+<div class="row"><b>技术要求：</b>listing 本地化、广告调优、利润核算、补货提醒、多平台 API</div>
+<div class="row"><b>匹配度：</b>模式：单行业产品化自动化订阅，B 级。月单量过万的跨境卖家付钱，续费点在平台规则变化与新站点接入；风险是 ERP 厂商自带 AI 功能免费化。长期收入评分 74 分（持续收入 23/规模化 20/增长性 15/客单毛利 8/匹配护城河 8），结论：主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1597162">B2B 智能销售 Agent SaaS 平台</a></h3>
+<div class="row"><span class="tag">AI SDR $250—600/月入门，约 $500/月/1,000 联系人，按人 $1.50（海外公开价）</span><span class="tag">程序员客栈今日新上 + 搜索抽样</span></div>
+<div class="row"><b>技术要求：</b>线索研究、个性化触达、回复处理、会议预约、CRM 回写</div>
+<div class="row"><b>匹配度：</b>模式：AI 获客 retainer，B 级（海外价）。外贸工厂/出海 SaaS 付钱，续费点在有效回复与会议量；风险是送达率、数据合规与平台封号，国内群发不做。长期收入评分 72 分（持续收入 22/规模化 19/增长性 15/客单毛利 9/匹配护城河 7），结论：主推（限外贸合规场景）。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1600982">聊天副驾驶 Chat Copilot</a></h3>
+<div class="row"><span class="tag">Copilot $29/坐席/月；AI 按解决 $0.99/次（Fin）、智齿国际站 $39/月含 50 次</span><span class="tag">程序员客栈今日新上 + 搜索抽样</span></div>
+<div class="row"><b>技术要求：</b>坐席回复推荐、会话总结、知识库引用、质检标签</div>
+<div class="row"><b>匹配度：</b>模式：企业 AI 实施+运维，B 级。有客服团队的电商/出海企业付钱，续费点在知识更新与质检规则；风险是客服平台自带 Copilot 低价捆绑。长期收入评分 71 分（持续收入 22/规模化 18/增长性 15/客单毛利 8/匹配护城河 8），结论：主推（下限，须绑垂直知识运维）。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1603340">云端称重监控 SaaS 平台</a></h3>
+<div class="row"><span class="tag">巡检平台参考 9,600—15,600 元/年（轻流）；海外 IoT 监控 $79—119/设备/月</span><span class="tag">程序员客栈今日新上 + 搜索抽样</span></div>
+<div class="row"><b>技术要求：</b>称重数据采集、异常告警、防错校验、报表、设备联网</div>
+<div class="row"><b>匹配度：</b>模式：B2B 垂直微 SaaS，B/C 级。食品/化工配料工厂付钱，续费靠多产线复制；风险是硬件集成与现场实施重、单厂年费低。长期收入评分 63 分（持续收入 18/规模化 16/增长性 12/客单毛利 9/匹配护城河 8），结论：观察，升级到 70 分须有硬件伙伴并拿到 10 个以上同类厂区。</div></div></div><h2 class="section">四、价格参考</h2>
+<table class="dtable"><thead><tr><th>类型</th><th>低端</th><th>中端</th><th>高端</th></tr></thead>
+<tbody><tr><td><b>品牌官网（深圳公开报价，B/C 级）</b></td><td>入门 3,000—5,000 元</td><td>标准 8,000—15,000 元</td><td>专业 20,000—50,000 元+</td></tr><tr><td><b>外贸独立站（深圳公开报价，B/C 级）</b></td><td>基础版 5,000—15,000 元</td><td>专业版 30,000—80,000 元（甜点区）</td><td>旗舰版 100,000—300,000 元+</td></tr><tr><td><b>小程序模板（猪八戒在架价，B 级）</b></td><td>¥108—¥999（9/15 条）</td><td>¥1,680—¥4,800</td><td>¥17,500（单条异常）</td></tr><tr><td><b>智能体平台/客服 AI（今日抽样，B 级）</b></td><td>Dify Pro $59/月</td><td>Dify Team $159/月、Copilot $29/坐席/月</td><td>Enterprise 询价、按解决 $0.99—2.00/次</td></tr><tr><td><b>AI SDR/销售 Agent（今日抽样，B 级）</b></td><td>入门 $250/月</td><td>$500/月/1,000 联系人</td><td>全托管 $2,500/月</td></tr><tr><td><b>跨境 ERP/出海（今日抽样，B 级）</b></td><td>店小秘 VIP1 2,016 元/年</td><td>领星约 1—2 万元/年</td><td>印尼 PT PMA 注册 $1,000—2,500 一次性</td></tr><tr><td><b>MES/WMS（今日抽样，B/C 级）</b></td><td>SaaS 1.5—8 万元/年</td><td>模块化项目 12—40 万元</td><td>私有化 30—150 万元</td></tr><tr><td><b>AI 月维护 / 自动化订阅（待验证假设）</b></td><td>工具订阅 $25—69/月</td><td>单行业订阅 3,000—8,000 元/月</td><td>企业全包 7,999—15,000 元/月</td></tr><tr><td><b>年维护费（公开报价，B/C 级）</b></td><td>合同额 10%/年</td><td>合同额 15%/年</td><td>许可费 20%/年</td></tr></tbody></table><h2 class="section">五、接单切入点</h2><div class="entry"><h3>企业智能体私有化实施 + 月运维订阅</h3><p>模式：企业 AI 平台实施+长期运维，B 级。谁付钱：数据不能出内网、已有 Docker 基础的中型企业。卖什么：一客一部署（避开多租户许可红线）+3 个业务场景接入+权限审计，报价实施费+3,000—8,000 元/月运维待验证（对标 Dify Cloud $59—159/月只是平台费）；续费点：新场景与模型成本治理；风险：客户自托管后砍运维。长期收入评分 76 分（持续收入 23/规模化 18/增长性 16/客单毛利 11/匹配护城河 8），结论：主推。</p><p><b>第一步：</b>7 天内做一套带审计日志的私有化演示，访谈 5 家企业 IT 负责人并报试点价；止损线：5 家无人付试点费或只愿买一次性部署则降级观察。</p></div><div class="entry"><h3>跨境卖家 AI 运营层订阅（listing 本地化+广告/利润自动化）</h3><p>模式：单行业产品化自动化订阅，B 级。谁付钱：已有 ERP、月单量过万的跨境卖家。卖什么：接在店小秘/领星之上的本地化流水线、广告异常提醒、利润对账，报价 2,000—5,000 元/月待验证（ERP 年费仅 2,016—20,000 元，AI 层须按省人力定价）；续费点：新站点与平台规则；风险：ERP 自带 AI 免费化。长期收入评分 74 分（持续收入 23/规模化 20/增长性 15/客单毛利 8/匹配护城河 8），结论：主推。</p><p><b>第一步：</b>7 天内访谈 5 家卖家，拿其 50 条 listing 做本地化+利润表演示并收试点意向；止损线：无人愿付月费定金则只作一次性本地化项目。</p></div><div class="entry"><h3>外贸 B2B 销售 Agent 代运营（按有效回复计费）</h3><p>模式：AI 获客 retainer，B 级（海外价锚）。谁付钱：有出口产品、缺海外销售的外贸工厂。卖什么：线索研究+合规邮件触达+回复分类+会议预约，报价对标 $500/月/1,000 联系人或按有效回复计费待验证；续费点：会议量与新市场拓展；风险：送达率与数据合规。长期收入评分 72 分（持续收入 22/规模化 19/增长性 15/客单毛利 9/匹配护城河 7），结论：主推（限外贸合规场景）。</p><p><b>第一步：</b>7 天内选 1 个细分品类做 200 家目标客户名单与触达样稿，访谈 5 家工厂外贸负责人；止损线：有效回复率低于 1% 或无人付试点费则停，不转国内群发。</p></div><div class="compact" style="margin-top:20px;color:var(--muted);font-size:13.5px">数据来源与局限：程序员客栈分类页 curl 200，85 个作品条目为平台展示样本、非真实需求单，无单条预算，预算用公开报价抽样补齐；猪八戒首页热销榜 15 条为在架价。B 级：平台在架价、厂商公开报价（Dify、Intercom Fin/Copilot、智齿国际站、AI SDR、店小秘/领星、印尼注册服务商）；C 级：服务商/媒体报价文章（MES/WMS 区间、巡检平台年费、深圳建站档位）；未核实：各条目真实成交价、续费率、国内 AI SDR 与智能体实施的实际成交价。平台预算不等于成交收入或利润。55 分以下低价模板站/小程序仅作短期现金流补充，不主推。今日扩搜核查 12 个候选（智能体平台、AI SDR、跨境 ERP、MES、WMS、客服副驾驶、设备巡检/IoT、出海印尼 8 类），淘汰低价铺量与纯模板类；关键新约束：Dify 社区版禁止多租户转售，智能体生意只能一客一部署卖实施与运维。</div><footer>数据来源：程序员客栈 / 猪八戒等平台公开需求、市场公开报价 · 仅供接单参考，不构成承诺</footer>
+</div><script>
+const ARCHIVE_DATES=["2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-12","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13"];const CURRENT_DATE="2026-12-30";
+document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
+</script></body></html>
