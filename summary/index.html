@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>每日总结 · 2026-12-31</title><style>
+<title>每日总结 · 2027-01-01</title><style>
 :root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff;--good:#1a7f37;--warn:#9a6700}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
@@ -37,76 +37,77 @@ h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px s
 .sitenav a.active{color:#0969da;border-color:#0969da;background:#ddf4ff;font-weight:600}
 .sitenav a:hover{color:#0969da;border-color:#0969da}
 .sitenav a.home:hover{color:#fff;opacity:.88}</style></head><body><div class="wrap"><nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/" class="active">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
-<header class="hero"><div class="hero-top"><div><h1>每日总结 · 2026-12-31</h1>
-<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 + 免费资源报告（周四深挖托管/数据库与自动化/MCP 基础设施）</div></div>
-<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2026-12-31" value="2026-12-31"></div></div></header>
-<div class="lede"><b>一句话定调：</b>年末收口日——GitHub cursor/plugins +2,574 登顶、Skills 与企业上下文层（ragflow/MinerU/firecrawl）同日回榜，agent-wechat 暂停兑现封号风险；机会主推文档→上下文私有部署订阅 75 分（B 级），模型 Qwen-Image-3.5 闭源发布、三大榜无变化。免费资源多项今日 23:59 截止，先领后用；新核 Northflank 常驻 Sandbox 与 Seemi Cloud MCP 免费数据库。</div>
+<header class="hero"><div class="hero-top"><div><h1>每日总结 · 2027-01-01</h1>
+<div class="meta">GitHub / 接单 / 机会 / 模型四份日报的一页浓缩 + 免费资源报告（周五深挖 GPU/Notebook/推理算力与生图生视频/语音/OCR/多模态）</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-12-02" max="2027-01-01" value="2027-01-01"></div></div></header>
+<div class="lede"><b>一句话定调：</b>元旦开局——GitHub 仍是 skills 与文档/上下文基础设施领涨，接单新信号集中在台账、质检与自动验收，机会线 PlugKit MRR 升至 30,900 美元（A 级支付证据）继续主推托管 MCP，模型年末三连发（Grok 5 Beta / River-1-Base / Agnes 3.1）。免费资源最大变化：微信小程序成长计划三期今日新开并新增 14 亿视频 Token，七牛与 SCNet 均已延期（纠正昨日「12-31 截止」口径），Sybil 全模型限免明晨 01:00 结束。</div>
 
 <h2 class="section">GitHub · 趋势与收藏仓</h2>
-<div class="card"><h3><a href="../github/2026-12-31.html">GitHub 分析报告 2026-12-31 →</a></h3><ul>
-<li>日榜 16 个、新上榜 9 个：cursor/plugins +2,574 居首、agent-sprite-forge +2,326、Decepticon +2,052、mattpocock/skills +1,689。Star 只算 D 级热度。</li>
-<li>上下文基础设施回潮：ragflow +635（总 97,227）、MinerU +403（4.5.8 于 12-30 发布）、firecrawl +515 同日回榜。</li>
-<li>安全/越狱成簇（Decepticon、jailbreaks +1,164、Moltskin +520）合规风险高；agent-wechat +1,024 但 12-30 已暂停并移除下载。</li>
-<li>机会映射：Skills 私有分发+审计、文档入库流水线可卖维护订阅；非官方协议连接器不做客户底座。</li>
+<div class="card"><h3><a href="../github/2027-01-01.html">GitHub 分析报告 2027-01-01 →</a></h3><ul>
+<li>日榜 11 个：agent-sprite-forge +1,260 居首（周增 +8,531，v1.2.2 新增 Codex 插件）、mattpocock/skills +1,489（总星 363,616 全场最高）、nv-uefi-unlocker +1,774 小基数爆发。Star 只算 D 级热度。</li>
+<li>上下文基础设施持续吸星：MinerU +968（总 90,595，4.5.8 于 12-30 发布）、firecrawl +1,189（总 227,384）、deer-flow +376、Shannon AI 渗透 +207。</li>
+<li>周榜看点：dsh-Go 周增 +13,294、Decepticon +9,499、Agent-Reach +8,475——移动端遥控 Agent 与安全 Agent 热度高，合规边界先行。</li>
+<li>机会映射：文档解析→知识库入库、skills 分发审计、网页抓取连接器仍是可卖维护订阅的三条线。</li>
 </ul></div>
 
 <h2 class="section">接单 · 网站需求扫描</h2>
-<div class="card"><h3><a href="../orders/2026-12-31.html">网站需求接单分析 2026-12-31 →</a></h3><ul>
-<li>客栈 84 个作品（留守 35/新上 49/下榜 47，轮换约 58%），兼职程序员 1,293,309（+390）；月雇佣主流 17,400 元、10,875 元、13,050 元。</li>
-<li>新信号：DocPilot 文档结构化、渗透/安全服务三连、智慧农业托管、电商仓储配送、家族信托合规知识系统、企业 RAG 知识库。</li>
-<li>值得验证（B 级公开报价、非成交）：单行业文档智能按页订阅（IDP $0.05—0.30/页）与 AI 安全/成本审计订阅。</li>
-<li>猪八戒小程序 ¥108—¥17,500，¥999 以下 9/15 条；纯建站无续费，只作入口须绑月费。</li>
+<div class="card"><h3><a href="../orders/2027-01-01.html">网站需求接单分析 2027-01-01 →</a></h3><ul>
+<li>客栈 83 个作品（留守 24/新上 59/下榜 60，轮换约 71%），兼职程序员 1,293,641（+332）；按月雇佣主流 10,875 元、17,400 元、6,525 元。</li>
+<li>新信号五处：股东股权台账/集体经济治理、一冶数字建造与 MES、BPM/低代码、根因/故障/异常检测三连、YOLO 复核与多 AI 工具自动验收。</li>
+<li>值得验证（B 级公开报价、非成交）：AI 工具自动验收+成本审计订阅 78 分、YOLO 质检复核订阅 76 分、股权台账年费版 74 分，均 70 分以上主推。</li>
+<li>猪八戒热销小程序 ¥108—¥4,800，¥999 以下 10/15 条；纯建站无续费，只作入口须绑月费。</li>
 </ul></div>
 
 <h2 class="section">机会 · 今日行动</h2>
-<div class="card"><h3><a href="../opportunities/2026-12-31.html">机会执行简报 2026-12-31 →</a></h3><ul>
+<div class="card"><h3><a href="../opportunities/2027-01-01.html">机会执行简报 2027-01-01 →</a></h3><ul>
 <li>台账 pending 88 / active 0 / done 1；今日无新入库，三条日报机会均与已有线同线。</li>
-<li>主推：文档→上下文基础设施私有部署订阅 75 分（B 级报价锚，部署 15,000—40,000 元+2,000—5,000 元/月待验证）。</li>
-<li>观察：营销/GEO 获客 retainer 67 分（B 级）；marketingskills/impeccable 热度仅 D 级、不是收入。</li>
-<li>止损线：7 天访谈 5 家无人愿付试点费则降级，不先做平台。</li>
+<li>主推模式 6 托管型 MCP 连接器订阅 86 分：PlugKit 经 TrustMRR/Whop 读数 MRR 30,900 美元、583 订阅、近 30 天收款 24,800 美元（A 级，收入非利润）；报价锚 19—49 美元/月待验证。</li>
+<li>主推模式 2 单行业产品化自动化订阅 78 分（B 级公开报价 retainer 500—4,000 美元/月区间）；须先锁定一个行业一个流程。</li>
+<li>本周目标：拿到 3 次真实报价反馈、至少 1 个付费试点或 1,500 元/月以上订阅意向；无付费信号的线按止损线降级。</li>
 </ul></div>
 
 <h2 class="section">模型 · 新发布与榜单</h2>
-<div class="card"><h3><a href="../models/2026-12-31.html">模型研究日报 2026-12-31 →</a></h3><ul>
-<li>阿里 Qwen-Image-3.5 12-30 发布：文生图+编辑统一模型，闭源 API 无权重；1K 输出 $0.012/张只算输出、参考图另收费（二手核查）。</li>
-<li>HF 趋势 TinyASR 守第 1、MiniCPM-o-5_5 跳至第 3、GLM-5.4 降至第 6；Stem Fission 新入第 22（MIT，约 4GB 显存档）。</li>
-<li>AA（12-23 版，榜首 Opus 5.6 65 分）、SuperCLUE、MTEB 三榜全部无变化。</li>
-<li>下载数为近一月下载、不是累计值；闭源图像 API 先算输入参考图张数再比价。</li>
+<div class="card"><h3><a href="../models/2027-01-01.html">模型研究日报 2027-01-01 →</a></h3><ul>
+<li>12-31 三连发：Grok 5 Beta 闭源申请制（标价输入 $2/输出 $6 每百万 token、Beta 五折，厂商称 AA 60 分未核实）；River-1-Base 2.66T 放权重但 5.32TB 且是基座非聊天；Agnes 3.1 Flash Apache 2.0、约需 84GB 显存。</li>
+<li>AA 更新到 12-31 版（44 个模型）：榜首 Opus 5.6 65 分不变，Kimi K3.2 Flash 44 分成开源最高，Ling 3.3 Flash 41 分新入第 15。</li>
+<li>HF 趋势 TinyASR 守第 1、MiniCPM-o-5_5 升至第 2、Qwen4 升至第 3；下载数为近一月下载、不是累计值。</li>
+<li>SuperCLUE（Nov 2026 版）与 MTEB 三榜全部无变化；个人电脑档优先 MiniCPM-o 5.5 量化与 Stem Fission 分轨实测。</li>
 </ul></div>
 
-<h2 class="section">免费资源报告 · 核查 2026-12-31</h2>
-<p class="muted">周四深挖⑤云主机/托管/数据库/存储、⑦自动化/后台任务/MCP 基础设施，兼查新发布与 7 天内到期：今日先扩搜核查 16 个候选，覆盖托管/数据库、MCP 基础设施、海外 LLM API、国内 LLM API 4 类，其中 11 个不在存量池；中英文各至少 2 组搜索。聚合站只作线索，主推回官方页核实，未核实不进主推。</p>
+<h2 class="section">免费资源报告 · 核查 2027-01-01</h2>
+<p class="muted">周五深挖⑥GPU/Notebook/推理算力、⑧生图生视频/语音/OCR/多模态，兼查新发布、限时活动与 7 天内到期：今日先扩搜核查 16 个候选，覆盖编程 Agent、国内 LLM API、海外 LLM API、GPU 算力、多模态 5 类，其中 6 个不在存量池；中英文各至少 2 组搜索。聚合站只作线索，主推回官方定价/文档核实，未核实不进主推。</p>
 <h3>A. 今日新发现 / 新核实</h3>
 <div class="card"><ul>
-<li><b>Northflank Sandbox</b>｜免费、需绑卡验证｜2 服务+2 Cron+1 数据库、最高约 $20/月资源，常驻不休眠｜适合常驻小服务+数据库+定时任务一体，超额按秒付费无席位费｜限制：绑卡后超 Sandbox 额度自动按量扣费，须设预算告警；官方称不适合生产｜<b>72 分，值得用</b>｜来源 northflank.com 官方博客/定价口径（今日核查）。</li>
-<li><b>Seemi Cloud MCP + 免费托管服务</b>｜免费、无卡｜每组织 1 个免费托管服务（PostgreSQL 18/MySQL 8/Redis/RabbitMQ 任一）+1 个免费存储账号，周期续期不自动删除｜12 月 1 日 GA、12-19 发布 MCP，可让 AI 一句话建库并写回连接串，适合 Agent 交付演示｜限制：新厂商、无国内区（阿姆斯特丹/华盛顿/洛杉矶/新加坡），生产数据慎放、先备份｜<b>72 分，值得试</b>｜来源 cloud.seemi.net 官方 MCP 页（今日核实）。</li>
-<li><b>MCPBackend Free</b>｜免费、无卡、永久｜1 项目、50MB SQLite、25k API 请求/月，含 Auth/RLS/Webhooks/远程 MCP/OpenAPI，可一键导出 SQL｜适合微课程/小工具后端，数据可迁出不锁死｜限制：容量很小，只够原型与低频工具｜<b>68 分，观察</b>｜来源 mcpbackend.com 官方页（今日核实）。</li>
-<li><b>Fly.io Free（11-23 新规）</b>｜免费、$5/月须绑卡｜无卡仅 $1/7 天且 Machine 5 分钟停机；绑卡每月 $5 用量、最多 3 Machines、卷 5GB、1 个 $4 Developer Postgres｜512MB 常驻约 $3.69/月可塞进 $5｜限制：<b>超 $5 整月从第一分钱全额计费</b>，不是只收超额，自动扣费陷阱明显｜<b>58 分，观察</b>｜来源 fly.io 官方 Free plan 公告（今日核实）。</li>
-<li>观察/淘汰：<b>Back4App Containers</b> 0.25vCPU/256MB 永久免费无卡但太小（55 分）；<b>Alwaysdata</b> 1GB/256MB 终身免费（55 分）；<b>Qdrant Cloud</b> 免费集群 0.5vCPU/1GB/4GB、<b>Zilliz/Weaviate/Pinecone Starter</b> 均有 $0 档但今日仅第三方口径、未回官方核清（55—62 分观察）；<b>Wasmer Edge</b> 150GB/月 WASM 场景窄（52 分淘汰）；<b>Serv00</b> 须每 90 天登录保活、非 Linux（40 分淘汰）。</li>
+<li><b>微信小程序成长计划三期（今日新开）</b>｜免费、无绑卡｜2027-01-01 至 06-30 报名，生文 10 亿 Token + 生图 10 万张 + <b>新增视频 14 亿 Token（须在计划页单独领取）</b>，资源包自申请成功起 6 个月有效｜文本 hy4-flash/hy4/deepseek-v4.1-flash-1214，生图 hy-image-v3.5-preview，视频 pixverse-video-v7；无云开发环境另送 6 个月个人版环境｜限制：一个小程序账号只能参加一次（二期已领不能再领三期），额度仅限小程序基础库/云函数/云托管/控制台来源、不是通用 API Key，单次生文输入超 50k Token 触发风控停用｜<b>86 分，值得领（有小程序）</b>｜官方来源 docs.cloudbase.net/ai/ai-inspire-plan（今日核查）。</li>
+<li><b>AssemblyAI 新账号 $50 额度</b>｜免费、无卡｜$50 一次性、官方称不失效，约合 185 小时预录转写或 333 小时流式（厂商 FAQ 口径）｜AssemblyAI-STT-3.7 预录 $0.21/小时、Universal-2 $0.15/小时，含说话人分离等附加项另计｜限制：免费档并发低（5 个新流式会话/分钟），额度不覆盖 LLM Gateway；敏感音频先看官方隐私条款再上传｜<b>76 分，值得领</b>｜官方来源 assemblyai.com/docs/billing-and-pricing（今日核查）。</li>
+<li><b>Qwen-Audio-4 语音免费额度（12-30 发布）</b>｜免费试用额度｜Live/ASR/流式 ASR 各 36,000 秒（10 小时）、TTS 10,000 字符，自开通/发布/批准较晚者起 90 天有效｜全双工实时对话、153 语言 ASR、TTS 声音克隆，适合微课程旁白与转写样例｜限制：新加坡/北京区域口径不同，额度互不通用，用完转按量付费——调用前在控制台确认剩余额度与计费开关｜<b>74 分，值得用</b>｜官方来源 QwenCloud/百炼模型与定价文档（二手核查官方页，今日复核）。</li>
+<li><b>ElevenLabs Starter 首月 $1（性价比付费）</b>｜$1 首月、之后 $6/月自动续费｜30,000 credits/月约 30 分钟语音，含商用许可与即时声音克隆，活动至 2027-01-12｜限制：仅月付、每账号一次、税费另计，不用须在第二期扣费前于订阅设置取消｜<b>62 分，观察</b>（只在确需商用配音时开）｜官方定价页口径（今日核查）。</li>
+<li>观察/未核实：<b>Comfy Cloud</b> 新用户（Google 注册）5 次免费运行、单次最长 10 分钟、RTX PRO 6000 96GB，一次性额度用完须付费（Standard $20/月、年付 $16/月），58 分观察、只够验工作流（官方 comfy.org/pricing 今日核实）；<b>百度飞桨 AI Studio/EasyDL</b> 第三方称 Notebook 100 小时限时免费、每日算力点换 V100 时长，官方文档今日未能直读、<b>未核实</b>，66 分观察不主推；<b>Vaaya</b> 每日 20 万 Token 但官方条款明示免费模型不在中国大陆提供，淘汰复核。</li>
 </ul></div>
 <h3>B. 到期 / 变化预警（7 天内）</h3>
 <div class="card"><ul>
-<li><b>今日 12-31 集中收口（今晚截止）：</b>七牛 Conatus 每日 1 亿 23:59 停调不转付费、腾讯 TokenHub 每模型 100 万领取截止（已领 1 年有效）、移动云 MoMA 2,500 万、国家超算网 MaaS 新客 1,000 万（赠额用完自动扣现金余额，账户勿留大额）、微信小程序成长计划 10 亿 Token 报名、华为码道积分、WorkBuddy Hy4 flash 免费期、Junie Lite 保证期、Kimi K2 下线。</li>
-<li><b>2027-01-01：</b>硅基流动 12-09 前旧 Key 停用须换新；Gemini 3.8 Flash 涨至 $1.50/$7.50 每百万 token；Sybil 限免 1-2 01:00（北京时间）结束。</li>
-<li><b>规则变化：</b>Railway Free 已由 $1/月上调至 $5/月用量（无卡、服务闲置休眠、1 项目 3 服务、每服务 0.5GB），存量池 78 分口径更新；商汤 SenseNova Token Plan 仍公测免费（6.9 Flash/U1.6 Lite，付费档即将上线、额度未公布），不押生产。</li>
+<li><b>明晨截止：Sybil 全模型限免 2027-01-02 01:00（北京时间）结束</b>，之后无免费档（Starter $20/月起）；今天把批处理跑完，不要把生产流量押在它上面。</li>
+<li><b>延期纠正（昨日口径作废）：</b>七牛 Conatus 每日 1 亿 Token 已延至 2027-01-31 23:59；SCNet 新客 1,000 万 Token 延至 2027-02-28 领取（领后 30 天有效，赠额用完自动扣现金余额，账户勿留大额、Key 设上限）；WorkBuddy DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 限免至 01-14、Hy4.1 flash 至 01-31（仅客户端内、每日额度未公布）。</li>
+<li><b>已收口：</b>腾讯 TokenHub 每模型 100 万领取已于 12-31 截止（已领 1 年有效）；微信二期已收口、今日起报三期；Gemini 3.8 Flash 今日起 $1.50/$7.50 每百万 token，成本表须重算。</li>
+<li><b>7 天内：</b>Devin 连 ChatGPT 免费 30 天须在 01-03 前兑换（含 200 美元 Devin Cloud 额度，模型调用消耗自己的 ChatGPT 套餐额度）；Google Vids 25 支免费 AI 视频至 01-31（官方未明示每月还是全期总量，保守按全期规划）。</li>
 </ul></div>
 <h3>C. 当前最佳组合</h3>
 <div class="card"><ul>
-<li><b>编程主力：</b>组合未变；今日新候选均为托管/MCP，未挤掉现任。</li>
-<li><b>API 主力：</b>今晚前限时薅满七牛；1 月起百炼新人包+已领 TokenHub/千帆额度接棒，EdgeOne Makers 每月 50 万内置模型 Token 补轻量调用。</li>
-<li><b>搜索数据：</b>组合未变（TinyFish 主力候选+Bright Data 补难抓页）。</li>
-<li><b>托管数据库：</b>新增 Northflank Sandbox 作常驻小服务位（绑卡须设告警）、Seemi 免费库作 Agent 建库演示位；Neon/Turso 仍为数据库主力，MCPBackend 只做原型。</li>
-<li><b>限时薅满顺序：</b>今天先领 TokenHub/MoMA/超算 MaaS/微信小程序 → 七牛跑批处理到 23:59 → 1-1 前换硅基流动旧 Key。</li>
+<li><b>编程主力：</b>组合未变；WorkBuddy 三模型限免作 1 月补充，今日新候选未挤掉现任。</li>
+<li><b>API 主力：</b>七牛延期后 1 月继续作限时大池；有小程序则微信三期作生文/生图/视频大池（非通用 API），两者互补。</li>
+<li><b>搜索数据：</b>组合未变，今日深挖 GPU/多模态、无新候选挑战现任。</li>
+<li><b>托管数据库：</b>组合未变（昨日 Northflank/Seemi 仍在观察验证期）。</li>
+<li><b>限时薅满顺序：</b>今天跑完 Sybil → 微信三期报名并单独领 14 亿视频 → 开 Qwen-Audio-4 的 90 天语音额度 → AssemblyAI $50 与既有语音额度不失效、囤着慢慢用。</li>
 </ul></div>
 
 <h2 class="section">今日行动（最多 3 条）</h2>
 <div class="card"><ul>
-<li>用脱敏文档跑 MinerU 解析→RAGFlow 入库→问答样例（约 2 小时），记录表格/扫描件失败样例，带样例访谈 2 家报价付费试点。</li>
-<li>做 1 个企业内部插件+skills 审计清单样例（借 Cursor 插件规范），访谈 3 家验证 3,000—8,000 元/月复扫报价。</li>
-<li>今晚截止前本人领取：TokenHub、移动云 MoMA、国家超算 MaaS、微信小程序成长计划；检查硅基流动旧 Key 并换新，超算账户勿留大额现金。</li>
+<li>本人确认微信小程序资格：未参加过成长计划的今日报三期并单独领取 14 亿视频 Token；已领二期的不要重复报名。Sybil 批处理今天跑完。</li>
+<li>向 5 个目标用户发托管 MCP 连接器试用邀请并报价 19—49 美元/月（待验证），记录愿试用人数与拒绝理由。</li>
+<li>用 Qwen-Audio-4 免费额度做 1 个微课程语音样例（ASR 转写+TTS 旁白），记录中文准确率与单课成本，出可报价数字。</li>
 </ul></div>
-<p class="muted">数据来源：2026-12-31 四份日报原文与免费资源官方定价/文档核查（核查日期 2026-12-31）；未核实处已标注，以官网/控制台为准。涉及注册、实名、绑卡、领取由用户本人操作。</p>
+<p class="muted">数据来源：2027-01-01 四份日报原文与免费资源官方定价/文档核查（核查日期 2027-01-01）；未核实处已标注，以官网/控制台为准。涉及注册、实名、绑卡、领取由用户本人操作。</p>
 </div><script>
-const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"];
+const ARCHIVE_DATES=["2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19","2026-12-20","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-25","2026-12-26","2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01"];
 document.getElementById("dp").addEventListener("change",e=>{const v=e.target.value;if(ARCHIVE_DATES.includes(v))location.href=v+".html";});
 </script></body></html>
