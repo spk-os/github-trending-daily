@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>网站需求接单分析 · 2027-01-01</title><style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e8e8e8;--accent:#0969da;--bg:#fafbfc;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;line-height:1.75}
+.wrap{max-width:100%;margin:0 auto;padding:32px 44px 80px}
+header.hero{border-bottom:3px solid var(--ink);padding-bottom:20px;margin-bottom:32px}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+header.hero h1{margin:0 0 8px;font-size:30px}
+header.hero .meta{color:var(--muted);font-size:14px}
+.dateselect{display:flex;align-items:center;gap:10px;padding-top:6px}
+.dateselect label{font-size:14px;color:var(--muted);white-space:nowrap}
+.dateselect input[type="date"]{font-size:14px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.sitenav{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.sitenav a{font-size:14px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--muted);background:#fff;white-space:nowrap}
+.sitenav a.active{color:var(--accent);border-color:var(--accent)}
+.sitenav a:hover{color:var(--accent)}
+h2.section{font-size:22px;margin:44px 0 20px;padding-left:12px;border-left:5px solid var(--accent)}
+.dtable{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:14.5px;overflow:hidden}
+.dtable th,.dtable td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.dtable thead th{background:#f6f8fa;font-size:13px;color:var(--muted)}
+.dtable tbody tr:last-child td{border-bottom:none}
+.compact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:14.5px;color:#333;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px}
+.card h3{margin:0 0 8px;font-size:16.5px}
+.card h3 a{color:var(--accent);text-decoration:none}
+.card .row{font-size:14px;margin:6px 0;color:#333}
+.card .row b{color:#111}
+.card .tag{font-size:12px;background:#f1f4f9;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-right:6px;color:#555;white-space:nowrap}
+.entry{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 26px;margin-bottom:14px}
+.entry h3{margin:0 0 8px;font-size:16.5px}
+.entry p{margin:6px 0;font-size:14.5px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+a{color:var(--accent)}
+@media(max-width:700px){.wrap{padding:20px 16px 60px}}
+</style></head><body><div class="wrap">
+<nav class="sitenav" aria-label="报告导航"><a href="../" class="home">← 返回总入口</a><a href="../summary/">每日总结</a><a href="../summary/weekly.html">一周总结</a><a href="../github/">GitHub 分析</a><a href="../orders/" class="active">接单分析</a><a href="../opportunities/">机会执行</a><a href="../models/">模型研究</a></nav>
+<header class="hero"><div class="hero-top"><div>
+<h1>网站需求接单分析报告</h1>
+<div class="meta">2027-01-01 · 网站类外包需求扫描、价格区间与接单切入点</div></div>
+<div class="dateselect"><label for="dp">选择日期</label><input type="date" id="dp" min="2026-10-13" max="2027-01-01" value="2027-01-01"></div>
+</div></header>
+
+<h2 class="section">一、今日需求速览</h2>
+<div class="compact">今日速览：程序员客栈分类页 83 个作品条目（昨日 84），留守 24、新上 59、下榜 60，轮换约 71%；兼职程序员 1,293,641 位（+332）。新信号集中在五处：股东股权台账/集体经济治理、一冶数字建造与 MES、BPM/低代码平台、根因/故障/异常检测三连、YOLO 复核与多 AI 工具自动验收；税政问答机器人、智慧物业亦新上。按月雇佣 6,525—26,100 元/月，主流 10,875 元（6 张）、17,400 元（4 张）、6,525 元（4 张）。猪八戒热销小程序在架价 ¥108—¥4,800（15 条，¥999 以下 10 条）。今日最值得验证的已跑通模式：单行业台账/治理产品化订阅与 AI 质检复核+异常检测订阅，均为 B 级公开报价证据、非成交收入。</div><h2 class="section">二、需求分类与价格</h2>
+<table class="dtable"><thead><tr><th>类别</th><th>需求量</th><th>预算区间</th><th>主流技术栈</th><th>备注</th></tr></thead>
+<tbody><tr><td><b>行业台账 / 治理平台</b></td><td>客栈今日可见约 6 条（股东股权台账、智慧农业托管、标识 ERP、智慧物业、永嘉信风债权、监理）</td><td>台账类 SaaS 常见 0.5—3 万元/年；定制治理平台单项目 4—15 万元（公开报价口径）</td><td>成员/股权台账、权限审计、报表导出、移动端查询、数据迁移校验</td><td>模式：单行业产品化自动化订阅；证据 B/C 级。钱在合规台账与年审报表，不在通用 CRUD。</td></tr><tr><td><b>工业制造 / 数字建造</b></td><td>客栈今日可见约 8 条（一冶数字建造、MES、生产管理、智能工业相机、炼厂汇、国家能源集团等）</td><td>MES 中小厂常见 5—20 万元/套+年维保 10%—20%；按月雇佣主流 10,875—17,400 元</td><td>工单/报工、设备联网、质量追溯、看板、PLC/相机接口</td><td>模式：企业 AI 实施+长期运维；证据 B 级。硬件与驻场重，只切报工/质检/异常层。</td></tr><tr><td><b>BPM / 低代码 / 数据中台</b></td><td>客栈今日可见约 5 条（企业自研 BPM、低代码平台、数据中台、Excel 报表、见字长大评语）</td><td>Dify Cloud $590—1,590/工作区/年；n8n Pro 60 欧元/月（1 万次执行，公开价）</td><td>流程引擎、表单、连接器、权限、报表自动化、API 网关</td><td>模式：Agent 连接器/MCP/API 基础设施；证据 B 级。卖连接器与治理，不卖裸低代码。</td></tr><tr><td><b>AI 质检 / 异常检测</b></td><td>客栈今日可见约 6 条（YOLO 复核、根因分析、故障预测、异常检测、智能胃肠镜、智能工业相机）</td><td>视觉质检订阅海外常见 $499/月起；国内单线部署 3—12 万元+年费（公开报价）</td><td>YOLO 推理、人工复核队列、误报统计、告警工单、模型迭代</td><td>模式：单行业产品化自动化订阅；证据 B/C 级。复核闭环与误报率报表是续费点。</td></tr><tr><td><b>知识库 / 问答机器人</b></td><td>客栈今日可见约 5 条（税政问答、云舒 AI 助手、智能文档、RAG 向量存储、AI 素材搜索）</td><td>Dify Professional $59/月（5,000 条消息）；自建运维约 $84—168/月（公开测算）</td><td>RAG、引用溯源、权限过滤、转人工、用量审计</td><td>模式：企业 AI 落地实施+运维；证据 B 级。税政/合规问答须带出处与免责边界。</td></tr><tr><td><b>官网 / 小程序 / 消费 App</b></td><td>客栈今日可见约 12 条（易赛电子前台、眼科医院小程序、本地团购、水果商城、CMS 等）</td><td>企业展示站 3,000—8,000 元、电商站 8,000—20,000 元（猪八戒口径）；热销小程序 ¥108—¥4,800</td><td>WordPress/Next.js、Uni-app、微信小程序、支付分销</td><td>模式：垂直微 SaaS/消费 App（低客单）；证据 B 级。纯建站无续费，只作入口。</td></tr></tbody></table><h2 class="section">三、值得跟进的需求</h2><div class="grid"><div class="card"><h3><a href="https://www.proginn.com/w/1598023">股东股权管理系统（集体经济组织成员与股权台账）</a></h3>
+<div class="row"><span class="tag">同类台账 SaaS 0.5—3 万元/年；定制 4—15 万元（公开报价）</span><span class="tag">程序员客栈今日新上</span></div>
+<div class="row"><b>技术要求：</b>成员/股权台账、分红计算、权限审计、年报导出</div>
+<div class="row"><b>匹配度：</b>模式：单行业产品化自动化订阅，B/C 级。村集体/合作社付年费，续费点是分红与年审报表，风险是政策口径与数据迁移。评分 74：持续收入 23/规模化 18/增长性 15/客单毛利 10/匹配护城河 8，主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1603569">YOLO 检测结果人工复核与质量统计工具</a></h3>
+<div class="row"><span class="tag">视觉质检 $499/月起（海外公开价）；国内单线 3—12 万元+年费</span><span class="tag">程序员客栈今日新上</span></div>
+<div class="row"><b>技术要求：</b>YOLO 推理、复核队列、误报/漏报统计、工单回写</div>
+<div class="row"><b>匹配度：</b>模式：单行业产品化自动化订阅，B 级。工厂质检负责人付费，续费点是误报率下降与模型迭代，风险是现场光照与样本。评分 76：持续收入 24/规模化 19/增长性 16/客单毛利 10/匹配护城河 7，主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1603571">多 AI 工具后台协作与自动验收原型</a></h3>
+<div class="row"><span class="tag">n8n Pro 60 欧元/月、Dify Team $159/月为成本锚；验收订阅待验证 1,000—3,000 元/月</span><span class="tag">程序员客栈今日新上</span></div>
+<div class="row"><b>技术要求：</b>多 Agent 编排、自动验收、日志审计、成本计量、网关</div>
+<div class="row"><b>匹配度：</b>模式：Agent 连接器/MCP/API 基础设施，B 级。已用 AI 工具的团队付费，续费点是验收与成本审计，风险是平台原生功能替代。评分 78：持续收入 24/规模化 20/增长性 17/客单毛利 9/匹配护城河 8，主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1603248">税政问答机器人</a></h3>
+<div class="row"><span class="tag">Dify Professional $59/月成本锚；企业问答部署 1—5 万元+月维护 1,000—3,000 元（待验证）</span><span class="tag">程序员客栈今日新上</span></div>
+<div class="row"><b>技术要求：</b>RAG、法规引用、权限、转人工、问答审计</div>
+<div class="row"><b>匹配度：</b>模式：企业 AI 实施+运维，B 级。财税服务商付费，续费点是法规更新与引用准确率，风险是错误答复责任。评分 71：持续收入 22/规模化 17/增长性 15/客单毛利 9/匹配护城河 8，主推。</div></div><div class="card"><h3><a href="https://www.proginn.com/w/1584209">企业自研 BPM 流程管理平台 / 低代码平台</a></h3>
+<div class="row"><span class="tag">按月雇佣主流 10,875—17,400 元；平台定制常见 8—30 万元（公开口径）</span><span class="tag">程序员客栈今日新上</span></div>
+<div class="row"><b>技术要求：</b>流程引擎、表单、连接器、权限审计</div>
+<div class="row"><b>匹配度：</b>模式：Agent 连接器/API 基础设施，B 级。只卖连接器与 AI 审批层、不重造 BPM，风险是项目制无续费。评分 66：持续收入 18/规模化 17/增长性 14/客单毛利 9/匹配护城河 8，观察。</div></div></div><h2 class="section">四、价格参考</h2>
+<table class="dtable"><thead><tr><th>类型</th><th>低端</th><th>中端</th><th>高端</th></tr></thead>
+<tbody><tr><td><b>品牌官网（平台预算）</b></td><td>模板 1,500—3,500 元</td><td>半定制 4,000—12,000 元</td><td>全定制 15,000—50,000 元</td></tr><tr><td><b>电商/外贸站（平台预算）</b></td><td>基础电商 8,000—15,000 元</td><td>带支付分销 15,000—30,000 元</td><td>多语言外贸站 2—20 万元+</td></tr><tr><td><b>模板站/小程序（在架价）</b></td><td>猪八戒热销 ¥108—¥999</td><td>¥1,680—¥3,950</td><td>¥4,800（今日热销上限）</td></tr><tr><td><b>年维护费（公开报价）</b></td><td>官网 10%—20% 建设费/年</td><td>系统维保许可费 10%—20%/年</td><td>专属 SLA 单独议价</td></tr><tr><td><b>AI 落地实施（公开价锚）</b></td><td>Dify Pro $59/月、n8n Starter 24 欧元/月</td><td>Dify Team $159/月、n8n Pro 60 欧元/月</td><td>企业版/VPC 定制报价</td></tr><tr><td><b>产品化自动化订阅（待验证）</b></td><td>单行业台账 0.5—1 万元/年</td><td>质检/验收订阅 1,000—3,000 元/月</td><td>多产线/多组织 3 万元/年+</td></tr></tbody></table><h2 class="section">五、接单切入点</h2><div class="entry"><h3>AI 工具自动验收+成本审计订阅</h3><p>模式：Agent 连接器/MCP/API 基础设施，B 级。谁付钱：已跑多 AI 工具的中小团队；卖什么：验收规则、日志审计、成本计量月报；报价 1,000—3,000 元/月待验证，续费点是每月审计报告，风险是平台原生替代。评分 78：持续收入 24/规模化 20/增长性 17/客单毛利 9/匹配护城河 8，主推。</p><p><b>第一步：</b>7 天访谈 5 个用 n8n/Dify 的团队，拿 1 个真实流程做免费验收样例并报价预售；止损线：无人愿付定金或试用费即降级观察。</p></div><div class="entry"><h3>单行业质检复核订阅（YOLO+人工复核）</h3><p>模式：单行业产品化自动化订阅，B 级。谁付钱：工厂质检负责人；卖什么：复核队列+误报统计+模型迭代；报价单线 3—12 万元部署+年费，续费点是误报率，风险是现场样本不足。评分 76：持续收入 24/规模化 19/增长性 16/客单毛利 10/匹配护城河 7，主推。</p><p><b>第一步：</b>7 天找 3 家工厂要历史检测图做离线误报率测算并付费验证；止损线：拿不到样本或误报无改善即停。</p></div><div class="entry"><h3>集体经济股权台账年费版</h3><p>模式：单行业产品化自动化订阅，B/C 级。谁付钱：村集体/合作社；卖什么：股权台账+分红+年报导出；报价 0.5—3 万元/年，续费点是年审分红，风险是政策与获客渠道。评分 74：持续收入 23/规模化 18/增长性 15/客单毛利 10/匹配护城河 8，主推。</p><p><b>第一步：</b>7 天访谈 5 个合作社/街道经管站确认年报痛点与付费主体；止损线：付费主体不清或只能一次性项目即降级。</p></div><div class="compact" style="margin-top:20px;color:var(--muted);font-size:13.5px">数据来源：程序员客栈分类页今日抓取 83 条作品条目、猪八戒首页热销小程序 15 条在架价，另加搜索抽样公开报价（企业站 3,000—8,000 元、Dify/n8n 官方价）。平台在架价与按月雇佣价为 B 级需求/报价证据，不等于成交收入或利润；台账/MES/质检区间含 C 级公开个案口径，未逐单核实成交。55 分以下纯建站/低价小程序只作短期现金流补充，不主推。</div><footer>数据来源：程序员客栈 / 猪八戒等平台公开需求、市场公开报价 · 仅供接单参考，不构成承诺</footer>
+</div><script>
+const ARCHIVE_DATES=["2027-01-01","2026-12-31","2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-13","2026-12-12","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-12-01","2026-11-30","2026-11-29","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23","2026-11-22","2026-11-21","2026-11-20","2026-11-19","2026-11-18","2026-11-17","2026-11-16","2026-11-15","2026-11-14","2026-11-13","2026-11-12","2026-11-11","2026-11-10","2026-11-09","2026-11-08","2026-11-07","2026-11-06","2026-11-05","2026-11-04","2026-11-03","2026-11-02","2026-11-01","2026-10-31","2026-10-30","2026-10-29","2026-10-28","2026-10-27","2026-10-26","2026-10-25","2026-10-24","2026-10-23","2026-10-21","2026-10-20","2026-10-19","2026-10-18","2026-10-17","2026-10-16","2026-10-15","2026-10-14","2026-10-13"];const CURRENT_DATE="2027-01-01";
+document.getElementById("dp").addEventListener("change",function(){var v=this.value;if(ARCHIVE_DATES.indexOf(v)>=0){location.href=v+".html";}else{this.value=CURRENT_DATE;}});
+</script></body></html>
