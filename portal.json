@@ -16,7 +16,7 @@
  "github": {
   "title": "GitHub 分析",
   "desc": "收藏仓库动态与 Trending 深度分析",
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "path": "github/",
   "cadence": "每天"
  },
