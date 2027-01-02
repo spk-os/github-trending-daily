@@ -37,7 +37,7 @@
  "models": {
   "title": "模型研究",
   "desc": "大模型全景指南与每日模型变化",
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "path": "models/",
   "cadence": "每天"
  }
